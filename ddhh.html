@@ -1,0 +1,2865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <link rel="stylesheet" href="ddhh.css">
+  <title>DERECHOS HUMANOS</title>
+  <style>
+    
+  </style>
+</head>
+<body>
+    <div class="titulo">Derechos Humanos</div>
+      <div class="quiz-container">
+    
+    
+    <form id="formQuiz"></form>
+    
+    <button onclick="finalizar()">Finalizar</button>
+  </div>
+
+  <script>
+    const todasPreguntas = [
+            {
+    texto: "¿Qué suceso histórico fue decisivo para la creación de la Declaración Universal de los Derechos Humanos de 1948?",
+    opciones: [
+        "A) La Revolución Industrial",
+        "B) La Primera Guerra Mundial",
+        "C) La Segunda Guerra Mundial",
+        "D) La Guerra Fría",
+        "E) Ninguna de las anteriores"
+    ],
+    correcta: [2]
+},
+{
+    texto: "¿Qué característica distingue a los derechos humanos de otros derechos civiles o políticos tradicionales?",
+    opciones: [
+        "A) Son otorgados por los gobiernos",
+        "B) Son universales e inherentes a toda persona",
+        "C) Dependen de la nacionalidad",
+        "D) Se aplican solo en tiempos de paz",
+        "E) Son únicamente económicos"
+    ],
+    correcta: [1]
+},
+{
+    texto: "En la Declaración Universal de los Derechos Humanos, ¿qué principio sustenta la igualdad entre todas las personas?",
+    opciones: [
+        "A) La equidad económica",
+        "B) La dignidad intrínseca del ser humano",
+        "C) El derecho al voto",
+        "D) La soberanía nacional",
+        "E) Ninguna de las anteriores"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Cuál es la relación entre los derechos humanos y la soberanía estatal según la ONU?",
+    opciones: [
+        "A) La soberanía siempre prevalece sobre los derechos humanos",
+        "B) Los derechos humanos limitan la soberanía para proteger a las personas",
+        "C) Los Estados pueden suspenderlos indefinidamente",
+        "D) Los derechos humanos solo se aplican a nivel interno",
+        "E) Los derechos humanos dependen del poder económico"
+    ],
+    correcta: [1]
+},
+{
+    texto: "La noción de 'indivisibilidad' de los derechos humanos significa que:",
+    opciones: [
+        "A) Se pueden negociar según el contexto",
+        "B) Un derecho puede ejercerse sin los demás",
+        "C) Todos los derechos son interdependientes y se refuerzan entre sí",
+        "D) Solo los derechos civiles y políticos son válidos",
+        "E) Son distintos para cada país"
+    ],
+    correcta: [2]
+},
+{
+    texto: "¿Qué organismo creado en 1945 se convirtió en el principal impulsor de los derechos humanos a nivel mundial?",
+    opciones: [
+        "A) La Liga de las Naciones",
+        "B) La Corte Penal Internacional",
+        "C) Las Naciones Unidas",
+        "D) La OTAN",
+        "E) La OEA"
+    ],
+    correcta: [2]
+},
+{
+    texto: "El principio de 'no discriminación' en derechos humanos implica que:",
+    opciones: [
+        "A) Solo las minorías tienen derechos especiales",
+        "B) Nadie puede ser tratado de forma distinta por motivos arbitrarios",
+        "C) Los Estados pueden establecer jerarquías de derechos",
+        "D) Los derechos se aplican solo a grupos específicos",
+        "E) Solo aplica en tiempos de guerra"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Qué derecho humano se ve más directamente vulnerado durante los conflictos armados internos?",
+    opciones: [
+        "A) El derecho al ocio",
+        "B) El derecho a la propiedad intelectual",
+        "C) El derecho a la vida y seguridad personal",
+        "D) El derecho al voto electrónico",
+        "E) Ninguna de las anteriores"
+    ],
+    correcta: [2]
+},
+{
+    texto: "¿Por qué los derechos económicos, sociales y culturales suelen considerarse 'progresivos'?",
+    opciones: [
+        "A) Porque solo se aplican en países desarrollados",
+        "B) Porque requieren realización gradual según recursos disponibles",
+        "C) Porque son opcionales para los Estados",
+        "D) Porque son menos importantes que los civiles y políticos",
+        "E) Porque no tienen base jurídica"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Qué documento complementa la Declaración Universal al convertirla en obligaciones jurídicas para los Estados?",
+    opciones: [
+        "A) La Carta de San Francisco",
+        "B) El Pacto Internacional de Derechos Civiles y Políticos",
+        "C) El Tratado de Versalles",
+        "D) La Declaración de Independencia",
+        "E) La Carta Democrática Interamericana"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Qué diferencia existe entre derechos humanos 'de primera generación' y 'de segunda generación'?",
+    opciones: [
+        "A) Los primeros son individuales, los segundos colectivos",
+        "B) Los primeros son civiles y políticos; los segundos, económicos, sociales y culturales",
+        "C) Los primeros son más modernos",
+        "D) No hay diferencia, son sinónimos",
+        "E) Los primeros son de aplicación opcional"
+    ],
+    correcta: [1]
+},
+{
+    texto: "El derecho de autodeterminación de los pueblos se considera parte de:",
+    opciones: [
+        "A) Los derechos culturales",
+        "B) Los derechos colectivos y de los pueblos",
+        "C) Los derechos individuales",
+        "D) Los derechos económicos",
+        "E) Ninguna de las anteriores"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Por qué la educación en derechos humanos es clave para su protección efectiva?",
+    opciones: [
+        "A) Porque sustituye la obligación del Estado",
+        "B) Porque genera conciencia y previene violaciones",
+        "C) Porque limita el acceso de las minorías",
+        "D) Porque facilita únicamente procesos judiciales",
+        "E) Porque es obligatoria en todos los países"
+    ],
+    correcta: [1]
+},
+{
+    texto: "En situaciones de emergencia nacional, algunos derechos pueden suspenderse temporalmente. ¿Cuál de los siguientes es NO derogable según el derecho internacional?",
+    opciones: [
+        "A) La libertad de expresión",
+        "B) El derecho al trabajo",
+        "C) La prohibición de la tortura",
+        "D) La libertad de reunión",
+        "E) El derecho a la propiedad"
+    ],
+    correcta: [2]
+},
+{
+    texto: "¿Qué órgano de la ONU se encarga principalmente de supervisar el cumplimiento de los derechos humanos?",
+    opciones: [
+        "A) La Asamblea General",
+        "B) El Consejo de Derechos Humanos",
+        "C) El Consejo de Seguridad",
+        "D) El FMI",
+        "E) La OMS"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Qué significa el principio de 'responsabilidad de proteger' aceptado por la ONU?",
+    opciones: [
+        "A) Que los Estados pueden intervenir por intereses económicos",
+        "B) Que la comunidad internacional puede actuar ante crímenes atroces cuando un Estado no protege a su población",
+        "C) Que los Estados pueden violar la soberanía sin límites",
+        "D) Que solo se aplica en conflictos entre dos países",
+        "E) Que se limita a desastres naturales"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Cuál es un ejemplo de derecho colectivo reconocido en tratados internacionales?",
+    opciones: [
+        "A) El derecho a la salud individual",
+        "B) El derecho a participar en elecciones",
+        "C) El derecho a un medio ambiente sano",
+        "D) El derecho a la propiedad privada",
+        "E) El derecho a la privacidad"
+    ],
+    correcta: [2]
+},
+{
+    texto: "El principio de progresividad en materia de derechos humanos obliga a los Estados a:",
+    opciones: [
+        "A) Retroceder si hay crisis económica",
+        "B) Garantizar niveles mínimos y avanzar en su realización sin retrocesos injustificados",
+        "C) Delegar en ONGs la protección de derechos",
+        "D) Aplicar solo los derechos civiles",
+        "E) Solo proteger los derechos básicos"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Qué relación existe entre desarrollo sostenible y derechos humanos?",
+    opciones: [
+        "A) Ninguna, son temas separados",
+        "B) El desarrollo sostenible es un derecho humano emergente y condición para otros derechos",
+        "C) Solo es relevante para países industrializados",
+        "D) Sustituye los derechos tradicionales",
+        "E) Es únicamente ambiental"
+    ],
+    correcta: [1]
+},
+{
+    texto: "¿Por qué la cooperación internacional es esencial para la efectividad de los derechos humanos?",
+    opciones: [
+        "A) Porque los Estados no pueden protegerlos solos frente a problemas globales",
+        "B) Porque elimina la necesidad de tratados",
+        "C) Porque hace opcionales los derechos humanos",
+        "D) Porque solo así se respetan las soberanías",
+        "E) Porque reduce costos judiciales"
+    ],
+    correcta: [0]
+},
+
+//    BOLO 2--------------------------------------------------------------------------------------
+
+    {
+        texto: "¿Qué característica fundamental tienen los derechos humanos respecto a todas las personas?",
+        opciones: [
+            "A) Son exclusivos de ciertos grupos sociales",
+            "B) Son universales y aplicables a todos",
+            "C) Dependen del país donde se viva",
+            "D) Solo se aplican a ciudadanos adultos",
+            "E) Pueden ser otorgados por el Estado"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué significa que los derechos humanos son innatos?",
+        opciones: [
+            "A) Que el Estado los concede al nacer",
+            "B) Que surgen de la naturaleza de la persona",
+            "C) Que dependen de la ley de cada país",
+            "D) Que solo aplican en la vida adulta",
+            "E) Que son opcionales según la sociedad"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Según la Declaración Universal de los Derechos Humanos, todos nacemos:",
+        opciones: [
+            "A) Con igualdad en dignidad y derechos",
+            "B) Dependiendo de nuestra nacionalidad",
+            "C) Con obligaciones sociales primero que derechos",
+            "D) Con derechos limitados por el Estado",
+            "E) Con privilegios según el género"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál es la diferencia principal entre derechos humanos y derechos fundamentales?",
+        opciones: [
+            "A) Los derechos humanos son universales, los fundamentales son nacionales",
+            "B) Los derechos fundamentales son universales, los humanos son locales",
+            "C) No existe diferencia entre ellos",
+            "D) Los derechos humanos dependen de la Constitución de cada país",
+            "E) Los derechos fundamentales solo protegen a minorías"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Qué derechos se consideran de Primera Generación?",
+        opciones: [
+            "A) Derechos económicos y sociales",
+            "B) Derechos civiles y políticos",
+            "C) Derechos de solidaridad",
+            "D) Derechos digitales",
+            "E) Derechos culturales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Los derechos de Segunda Generación están relacionados principalmente con:",
+        opciones: [
+            "A) Libertad de expresión",
+            "B) Bienestar económico, social y cultural",
+            "C) Derechos de los pueblos",
+            "D) Seguridad jurídica individual",
+            "E) Libertad política"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué derechos pertenecen a la Tercera Generación?",
+        opciones: [
+            "A) Derechos civiles y políticos",
+            "B) Derechos económicos",
+            "C) Derechos de solidaridad y colectivos de los pueblos",
+            "D) Derechos de la información",
+            "E) Derechos individuales"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "¿Cuál de estos derechos es un ejemplo de los derechos de Cuarta Generación?",
+        opciones: [
+            "A) Derecho a la educación",
+            "B) Derecho a la paz",
+            "C) Derecho a la privacidad digital",
+            "D) Derecho a la salud",
+            "E) Derecho al trabajo"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Los derechos humanos son inalienables e intransferibles, esto significa que:",
+        opciones: [
+            "A) Pueden ser vendidos o cedidos",
+            "B) Nadie puede renunciar a ellos ni el Estado disponer de ellos arbitrariamente",
+            "C) Solo el Estado puede transferirlos",
+            "D) Son temporales",
+            "E) Dependen de la voluntad de la mayoría"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué implica que los derechos humanos sean acumulativos e imprescriptibles?",
+        opciones: [
+            "A) Que se pueden perder con el tiempo",
+            "B) Que se adquieren nuevos derechos y no prescriben",
+            "C) Que solo aplican mientras dure la ley",
+            "D) Que se pueden jerarquizar según el país",
+            "E) Que pueden limitarse arbitrariamente"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La universalidad de los derechos humanos significa que:",
+        opciones: [
+            "A) Son iguales para todos y nadie puede ser discriminado",
+            "B) Solo aplican en países desarrollados",
+            "C) Solo protegen a ciertos grupos",
+            "D) Pueden ser modificados según la cultura",
+            "E) Dependen del género"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Los derechos humanos trascienden las fronteras nacionales, lo que significa que:",
+        opciones: [
+            "A) Solo aplican dentro de cada país",
+            "B) La comunidad internacional puede intervenir si se violan",
+            "C) No se aplican a extranjeros",
+            "D) Dependen de tratados comerciales",
+            "E) Solo aplican a personas con ciudadanía"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Cuál de los siguientes NO es un derecho de Primera Generación?",
+        opciones: [
+            "A) Libertad de expresión",
+            "B) Derecho a un juicio justo",
+            "C) Derecho al trabajo",
+            "D) Libertad de religión",
+            "E) Derecho al sufragio"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Los derechos de Segunda Generación incluyen:",
+        opciones: [
+            "A) Derecho a la vida",
+            "B) Derecho a la libertad de reunión",
+            "C) Derecho a la educación y a la salud",
+            "D) Libertad de opinión",
+            "E) Derecho a la participación política"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Un ejemplo de derecho de Tercera Generación es:",
+        opciones: [
+            "A) Derecho al libre tránsito",
+            "B) Derecho a la paz",
+            "C) Derecho a la libertad de expresión",
+            "D) Derecho a la seguridad social",
+            "E) Derecho a la privacidad"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Derechos como el derecho a la reputación digital y el derecho al olvido corresponden a:",
+        opciones: [
+            "A) Primera Generación",
+            "B) Segunda Generación",
+            "C) Cuarta Generación",
+            "D) Tercera Generación",
+            "E) Ninguna Generación"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "La defensa de los derechos humanos es responsabilidad de:",
+        opciones: [
+            "A) Solo del Estado",
+            "B) Solo de organizaciones internacionales",
+            "C) Toda la sociedad y cada persona",
+            "D) Solo de los abogados",
+            "E) Solo de los tribunales"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "¿Qué principio indica que todos los derechos humanos son interdependientes e indivisibles?",
+        opciones: [
+            "A) Que se pueden jerarquizar",
+            "B) Que uno depende de otro para garantizar la dignidad",
+            "C) Que solo algunos derechos son esenciales",
+            "D) Que se aplican solo en caso de conflicto",
+            "E) Que se pueden ignorar en circunstancias especiales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Los derechos humanos son obligatorios para:",
+        opciones: [
+            "A) Solo los Estados",
+            "B) Solo la comunidad internacional",
+            "C) Estados y particulares",
+            "D) Solo organizaciones civiles",
+            "E) Ninguno, son opcionales"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Los derechos de Segunda Generación fueron reconocidos especialmente después de:",
+        opciones: [
+            "A) Revolución Francesa",
+            "B) Primera Guerra Mundial",
+            "C) Segunda Guerra Mundial",
+            "D) Revolución Industrial",
+            "E) Movimientos digitales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El derecho a buscar asilo en caso de persecución política corresponde a:",
+        opciones: [
+            "A) Derechos de Segunda Generación",
+            "B) Derechos de Cuarta Generación",
+            "C) Derechos de Primera Generación",
+            "D) Derechos de Tercera Generación",
+            "E) Derechos locales"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "El derecho a la libre circulación y elección de residencia es:",
+        opciones: [
+            "A) Un derecho económico",
+            "B) Un derecho civil y político",
+            "C) Un derecho de solidaridad",
+            "D) Un derecho digital",
+            "E) Un derecho social"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La protección contra la tortura y tratos crueles es:",
+        opciones: [
+            "A) Derecho de Primera Generación",
+            "B) Derecho de Segunda Generación",
+            "C) Derecho de Tercera Generación",
+            "D) Derecho de Cuarta Generación",
+            "E) Ninguna Generación"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El derecho a la información y libertad digital pertenece a:",
+        opciones: [
+            "A) Derechos de Tercera Generación",
+            "B) Derechos de Cuarta Generación",
+            "C) Derechos de Primera Generación",
+            "D) Derechos de Segunda Generación",
+            "E) Ninguna Generación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El derecho a un ambiente sano y ecológicamente equilibrado corresponde a:",
+        opciones: [
+            "A) Derechos de Segunda Generación",
+            "B) Derechos de Primera Generación",
+            "C) Derechos de Tercera Generación",
+            "D) Derechos de Cuarta Generación",
+            "E) Derechos locales"
+        ],
+        correcta: [2]
+    },
+
+    //------BOLO 3 ---------------------------------------------------------------------------------
+    {
+        texto: "¿Cuál fue el primer instrumento integral de derechos humanos proclamado por una organización internacional universal?",
+        opciones: [
+            "A) Pacto Internacional de Derechos Civiles y Políticos",
+            "B) Declaración Universal de los Derechos Humanos",
+            "C) Convención Americana sobre Derechos Humanos",
+            "D) Convención Internacional sobre la Protección de los Derechos de las Personas con Discapacidad",
+            "E) Protocolo de San Salvador"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿En qué año se adoptaron el Pacto Internacional de Derechos Civiles y Políticos y el Pacto Internacional de Derechos Económicos, Sociales y Culturales?",
+        opciones: [
+            "A) 1948",
+            "B) 1966",
+            "C) 1978",
+            "D) 1985",
+            "E) 1990"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué órgano supervisa los informes de los Estados parte sobre el cumplimiento del Pacto Internacional de Derechos Civiles y Políticos (PIDCP)?",
+        opciones: [
+            "A) Comité de Derechos Humanos",
+            "B) Comité de Derechos Económicos, Sociales y Culturales",
+            "C) Corte Interamericana de Derechos Humanos",
+            "D) Comité contra la Tortura (CAT)",
+            "E) Defensoría del Pueblo"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Qué permite el Protocolo Facultativo del PIDCP?",
+        opciones: [
+            "A) Presentar denuncias de Estados contra individuos",
+            "B) Presentar peticiones individuales de violaciones de derechos",
+            "C) Obligar a los Estados a ratificar el PIDCP",
+            "D) Establecer la Corte Interamericana de Derechos Humanos",
+            "E) Cambiar los derechos establecidos en el PIDCP"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El PIDESC requiere que los Estados parte:",
+        opciones: [
+            "A) Presenten informes periódicos sobre la observancia de los derechos",
+            "B) Presenten denuncias ante la ONU",
+            "C) Creen un Comité de Derechos Humanos",
+            "D) Implementen protocolos para violencia sexual",
+            "E) Ratifiquen el Protocolo de San Salvador"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál de los siguientes Comités recibe informes periódicos sobre el cumplimiento de la Convención para la Eliminación de Todas las Formas de Discriminación contra la Mujer?",
+        opciones: [
+            "A) CERD",
+            "B) CEDAW",
+            "C) CAT",
+            "D) Comité de Derechos del Niño",
+            "E) Comité de Derechos Económicos, Sociales y Culturales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué convención crea un Comité contra la Tortura (CAT)?",
+        opciones: [
+            "A) Convención sobre los Derechos del Niño",
+            "B) Convención contra la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes",
+            "C) Convención Internacional sobre los Derechos de las Personas con Discapacidad",
+            "D) Convención Interamericana para Prevenir y Sancionar la Tortura",
+            "E) Protocolo de San Salvador"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Cuál es la función principal de la Comisión Interamericana de Derechos Humanos (CIDH)?",
+        opciones: [
+            "A) Emitir sentencias definitivas sobre violaciones de derechos humanos",
+            "B) Promover y supervisar la observancia de los derechos humanos en los Estados miembros",
+            "C) Representar a los Estados en la ONU",
+            "D) Redactar tratados internacionales",
+            "E) Dictar leyes sobre derechos humanos"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿En qué año entró en vigor la Convención Americana sobre Derechos Humanos?",
+        opciones: [
+            "A) 1969",
+            "B) 1978",
+            "C) 1985",
+            "D) 1995",
+            "E) 2003"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Cuál de los siguientes instrumentos es un Protocolo Adicional a la Convención Americana sobre Derechos Humanos en materia de Derechos Económicos, Sociales y Culturales?",
+        opciones: [
+            "A) Protocolo de San Salvador",
+            "B) Convención de Belem do Pará",
+            "C) Protocolo Facultativo del PIDCP",
+            "D) Convención sobre la Eliminación de la Discriminación Racial",
+            "E) Protocolo de Estambul"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Qué establece la Convención de Belem do Pará?",
+        opciones: [
+            "A) Prevención de la tortura",
+            "B) Eliminación de la discriminación racial",
+            "C) Prevención, sanción y erradicación de la violencia contra la mujer",
+            "D) Protección de trabajadores migrantes",
+            "E) Derechos de las personas con discapacidad"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "¿Cuál de las siguientes Convenciones no permite denuncias individuales?",
+        opciones: [
+            "A) Convención sobre los Derechos del Niño",
+            "B) Convención contra la Tortura",
+            "C) CEDAW",
+            "D) CERD",
+            "E) PIDCP"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El Tribunal Constitucional Plurinacional de Bolivia tiene como función principal:",
+        opciones: [
+            "A) Controlar los informes de los Estados ante la ONU",
+            "B) Velar por la supremacía de la Constitución y derechos fundamentales",
+            "C) Elaborar leyes nacionales",
+            "D) Supervisar la Defensoría del Pueblo",
+            "E) Presentar denuncias ante la Corte Interamericana"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Defensoría del Pueblo en Bolivia puede:",
+        opciones: [
+            "A) Interponer acciones legales sin mandato",
+            "B) Aprobar leyes en materia de derechos humanos",
+            "C) Ratificar tratados internacionales",
+            "D) Dictar sentencias judiciales",
+            "E) Controlar el Poder Judicial"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Según la Corte Interamericana, la violencia sexual cometida por agentes estatales:",
+        opciones: [
+            "A) Siempre requiere denuncia formal de la víctima",
+            "B) Puede presumirse por indicios y causa sufrimiento severo",
+            "C) No constituye violación de derechos humanos",
+            "D) Es responsabilidad exclusiva de la policía",
+            "E) Solo ocurre en detenciones prolongadas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Pacto Internacional de Derechos Civiles y Políticos creó:",
+        opciones: [
+            "A) Comité de Derechos Económicos, Sociales y Culturales",
+            "B) Comité de Derechos Humanos",
+            "C) Corte Interamericana de Derechos Humanos",
+            "D) Comité para la Eliminación de la Discriminación Racial",
+            "E) Protocolo de San Salvador"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué obliga la Convención Internacional sobre los Derechos de las Personas con Discapacidad?",
+        opciones: [
+            "A) Garantizar derechos y dignidad de las personas con discapacidad",
+            "B) Obligar a los Estados a presentar informes de tortura",
+            "C) Supervisar la violencia contra la mujer",
+            "D) Revisar las decisiones judiciales nacionales",
+            "E) Crear un comité de trabajadores migrantes"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El caso 'Campos y Otros vs. Bolivia' determinó que:",
+        opciones: [
+            "A) La Corte no puede investigar allanamientos policiales",
+            "B) El Estado es responsable de la integridad de personas bajo su custodia",
+            "C) Las denuncias individuales no son válidas",
+            "D) La violencia sexual no constituye violación de derechos",
+            "E) Solo los tribunales nacionales pueden dictar medidas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El caso 'Angulo Losada vs. Bolivia' evidencia:",
+        opciones: [
+            "A) Violencia institucional y violación de derechos de acceso a la justicia",
+            "B) Violación de derechos laborales",
+            "C) Cumplimiento pleno del Protocolo de Estambul",
+            "D) Violación de derechos económicos y sociales",
+            "E) Solo cuestiones de derecho internacional humanitario"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuántos miembros independientes integran la Comisión Interamericana de Derechos Humanos?",
+        opciones: [
+            "A) 5",
+            "B) 7",
+            "C) 10",
+            "D) 18",
+            "E) 23"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué función tiene la Corte Interamericana en su competencia consultiva?",
+        opciones: [
+            "A) Emitir sentencias definitivas sobre violaciones",
+            "B) Responder consultas sobre interpretación de la Convención Americana",
+            "C) Supervisar la CIDH",
+            "D) Aprobar tratados internacionales",
+            "E) Dictar medidas cautelares"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Las medidas provisionales de la Corte Interamericana se aplican cuando:",
+        opciones: [
+            "A) Hay casos de extrema gravedad y urgencia para evitar daños irreparables",
+            "B) Se requiere modificar un tratado internacional",
+            "C) Los Estados solicitan asesoría legal",
+            "D) Se ratifica un protocolo adicional",
+            "E) Solo en casos de violencia económica"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La Declaración Universal de los Derechos Humanos fue adoptada como:",
+        opciones: [
+            "A) Un tratado vinculante con fuerza legal inmediata",
+            "B) Una resolución de la Asamblea General sin valor jurídico normativo inicial",
+            "C) Un acuerdo bilateral entre Estados",
+            "D) Un protocolo del PIDCP",
+            "E) Un reglamento interno de la ONU"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Qué instrumentos integran la Carta Internacional de Derechos Humanos?",
+        opciones: [
+            "A) Declaración Universal y los dos Pactos Internacionales de Derechos Humanos",
+            "B) Convención de Belem do Pará y Protocolo de San Salvador",
+            "C) Convención sobre la Tortura y CEDAW",
+            "D) CIDH y Corte Interamericana",
+            "E) Tribunal Constitucional y Defensoría del Pueblo"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál de los siguientes organismos fue creado por la ONU para supervisar el PIDESC?",
+        opciones: [
+            "A) Comité de Derechos Humanos",
+            "B) Comité de Derechos Económicos, Sociales y Culturales",
+            "C) CIDH",
+            "D) Corte Interamericana",
+            "E) Defensoría del Pueblo"
+        ],
+        correcta: [1]
+    },
+
+    //-----BOLO 4 ------------------------------------------------------------------------------------------------------------
+    {
+        texto: "¿Quién es responsable del mantenimiento del orden público y la seguridad en los Estados democráticos?",
+        opciones: [
+            "A) La sociedad civil",
+            "B) El Estado",
+            "C) Las organizaciones privadas",
+            "D) Los organismos internacionales",
+            "E) Las fuerzas políticas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Las organizaciones encargadas de hacer cumplir la ley suelen ser de tipo:",
+        opciones: [
+            "A) Horizontal y flexible",
+            "B) Jerárquico y cerrado",
+            "C) Solo comunitario",
+            "D) Mixto",
+            "E) Informal"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Una característica del sistema cerrado de aplicación de la ley es:",
+        opciones: [
+            "A) Cadena de mando rígida",
+            "B) Participación activa del público",
+            "C) Capacidad proactiva frente a eventos",
+            "D) Flexibilidad en recursos",
+            "E) Transparencia total"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El enfoque de 'política comunitaria' busca:",
+        opciones: [
+            "A) Crear entendimiento mutuo entre la comunidad y la policía",
+            "B) Centralizar decisiones policiales",
+            "C) Limitar la participación del público",
+            "D) Privatizar la seguridad",
+            "E) Reforzar autoridad sin consulta"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Entre las responsabilidades principales de los servicios encargados de la ley se encuentra:",
+        opciones: [
+            "A) Gestionar la economía",
+            "B) Prevenir y detectar delitos",
+            "C) Formular leyes",
+            "D) Supervisar elecciones",
+            "E) Coordinar política internacional"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Según el texto, la mayoría de los recursos de la policía se emplea en:",
+        opciones: [
+            "A) Investigación y detección del delito",
+            "B) Prevención comunitaria",
+            "C) Educación ciudadana",
+            "D) Organización de eventos",
+            "E) Capacitación social"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El concepto de proporcionalidad en el uso de la fuerza policial implica:",
+        opciones: [
+            "A) Uso ilimitado de facultades",
+            "B) Equivalencia entre amenaza, objetivo y acción policial",
+            "C) Evitar arrestos",
+            "D) Aplicar sanciones arbitrarias",
+            "E) Intervenir sin restricciones"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La facultad de arresto y uso de la fuerza legal corresponde a:",
+        opciones: [
+            "A) Ciudadanos comunes",
+            "B) Funcionarios encargados de hacer cumplir la ley",
+            "C) Organismos internacionales",
+            "D) Comités comunitarios",
+            "E) Funcionarios judiciales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Al ejercer facultades policiales se deben considerar:",
+        opciones: [
+            "A) Opinión pública",
+            "B) Legalidad, necesidad y proporcionalidad",
+            "C) Rentabilidad",
+            "D) Costos administrativos",
+            "E) Prestigio institucional"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La legalidad en la actuación policial significa:",
+        opciones: [
+            "A) Que los medios y métodos deben estar dentro de la ley",
+            "B) Que siempre se requiere autorización judicial",
+            "C) Que se puede actuar fuera de la ley en emergencias",
+            "D) Que se pueden omitir protocolos internos",
+            "E) Que los resultados son secundarios"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La necesidad en el contexto policial implica:",
+        opciones: [
+            "A) Intervenir cuando un bien jurídicamente protegido corre peligro",
+            "B) Usar la fuerza como primera opción",
+            "C) Evitar la intervención en todo caso",
+            "D) Intervenir solo por órdenes superiores",
+            "E) Delegar siempre a otros organismos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál es la prioridad tradicional de los organismos de aplicación de la ley?",
+        opciones: [
+            "A) Servicio comunitario",
+            "B) Protección de víctimas",
+            "C) Detener delincuentes",
+            "D) Promoción de derechos humanos",
+            "E) Educación ciudadana"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Entre los poderes policiales adicionales están:",
+        opciones: [
+            "A) Registro y secuestro de objetos relevantes",
+            "B) Decidir leyes locales",
+            "C) Emitir sanciones administrativas",
+            "D) Supervisión de elecciones",
+            "E) Administrar justicia"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Una limitación del sistema cerrado de las organizaciones policiales es:",
+        opciones: [
+            "A) Responder solo a estímulos reactivos",
+            "B) Participación amplia de la comunidad",
+            "C) Uso proactivo de recursos",
+            "D) Flexibilidad interna",
+            "E) Transparencia total"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El cambio hacia un sistema abierto en la aplicación de la ley busca:",
+        opciones: [
+            "A) Mejorar la relación con la comunidad",
+            "B) Reducir la responsabilidad de la policía",
+            "C) Mantener decisiones verticales",
+            "D) Centralizar todos los recursos",
+            "E) Limitar tareas a arrestos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Qué tarea suele recibir menos atención en los organismos de aplicación de la ley?",
+        opciones: [
+            "A) Detención de delincuentes",
+            "B) Servicio a la comunidad",
+            "C) Prevención de delitos",
+            "D) Protección de víctimas",
+            "E) Investigación científica"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El principio de proporcionalidad impide:",
+        opciones: [
+            "A) Usar fuerza excesiva para delitos menores",
+            "B) Supervisar el orden público",
+            "C) Evitar la aplicación de la ley",
+            "D) Detener delincuentes peligrosos",
+            "E) Tomar decisiones judiciales arbitrarias"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El objetivo de la política comunitaria es:",
+        opciones: [
+            "A) Compartir la responsabilidad de la ley entre policía y sociedad",
+            "B) Hacer cumplir la ley unilateralmente",
+            "C) Reducir recursos policiales",
+            "D) Fortalecer el sistema cerrado",
+            "E) Eliminar la policía"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál es la función de detección del delito?",
+        opciones: [
+            "A) Investigar y resolver delitos ya cometidos",
+            "B) Prevenir delitos antes de que ocurran",
+            "C) Coordinar actividades comunitarias",
+            "D) Mantener paz en reuniones públicas",
+            "E) Regular economía local"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La capacidad limitada de un sistema cerrado se manifiesta en:",
+        opciones: [
+            "A) Responder solo a estímulos reactivos",
+            "B) Comunicación abierta con la comunidad",
+            "C) Capacidad proactiva",
+            "D) Delegación de facultades a ciudadanos",
+            "E) Transparencia total"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Entre las características de la organización jerárquica están:",
+        opciones: [
+            "A) Cadena de mando rígida",
+            "B) Separación estricta de poderes",
+            "C) Procesos de decisión verticales",
+            "D) Participación comunitaria plena",
+            "E) Alta flexibilidad interna"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Los organismos de aplicación de la ley en sistemas democráticos buscan:",
+        opciones: [
+            "A) Promover derechos humanos y seguridad",
+            "B) Ignorar necesidades de la comunidad",
+            "C) Mantener relaciones autoritarias",
+            "D) Evitar cooperación con la sociedad",
+            "E) Solo sancionar delitos"
+        ],
+        correcta: [0]
+    },
+    //----------------BOLO 5---------------------------
+    {
+        texto: "¿Cuál es la función principal de los organismos de aplicación de la ley?",
+        opciones: [
+            "A) Mantener el orden público y hacer cumplir la ley",
+            "B) Dictar leyes nacionales",
+            "C) Supervisar el trabajo de los jueces",
+            "D) Administrar instituciones educativas",
+            "E) Controlar los medios de comunicación"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Según el texto, la aplicación de la ley requiere de:",
+        opciones: [
+            "A) Solo el cumplimiento estricto de reglas",
+            "B) Entender la letra y el espíritu de la ley",
+            "C) Actuar con arbitrariedad en casos complejos",
+            "D) Ignorar circunstancias específicas",
+            "E) Evitar la toma de decisiones éticas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El desempeño de un funcionario policial debe ser:",
+        opciones: [
+            "A) Legal, razonable y no arbitrario",
+            "B) Flexible y sin responsabilidad",
+            "C) Basado en intereses personales",
+            "D) Solo reactivo ante incidentes",
+            "E) Independiente de la ética profesional"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Uno de los riesgos de prácticas policiales arbitrarias es:",
+        opciones: [
+            "A) Destruir la confianza y credibilidad",
+            "B) Mejorar la eficiencia en el servicio",
+            "C) Reducir conflictos sociales",
+            "D) Fortalecer la autoridad de la institución",
+            "E) Facilitar la cooperación internacional"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La ética policial implica:",
+        opciones: [
+            "A) Conocer los poderes y evitar efectos corruptores",
+            "B) Actuar solo según conveniencia personal",
+            "C) Priorizar la fuerza sobre la ley",
+            "D) Evitar la supervisión institucional",
+            "E) Ignorar los derechos humanos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La diferencia entre un funcionario policial y un delincuente radica en:",
+        opciones: [
+            "A) Cumplir la ley y actuar lícitamente",
+            "B) Usar la fuerza siempre que sea posible",
+            "C) Evitar la interacción con la comunidad",
+            "D) No asumir responsabilidades",
+            "E) Aplicar normas arbitrarias"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La ética personal del funcionario se relaciona con:",
+        opciones: [
+            "A) Sus valores, moral y creencias individuales",
+            "B) Únicamente las órdenes de sus superiores",
+            "C) La presión de la comunidad",
+            "D) La experiencia de otros funcionarios",
+            "E) La legislación internacional únicamente"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La ética de grupo puede influir en el funcionario porque:",
+        opciones: [
+            "A) Existe presión para aceptar la cultura del grupo",
+            "B) Siempre es más correcta que la ética personal",
+            "C) No tiene efecto en el comportamiento individual",
+            "D) Reemplaza la ética profesional",
+            "E) Limita la actuación individual solo en oficinas"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Un código de ética profesional busca:",
+        opciones: [
+            "A) Garantizar confianza y protección al público",
+            "B) Reducir responsabilidades de los profesionales",
+            "C) Evitar la supervisión de las autoridades",
+            "D) Sustituir la legislación vigente",
+            "E) Obligar a actuar sin criterios éticos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El Código de Conducta para funcionarios policiales de la ONU fue aprobado en:",
+        opciones: [
+            "A) 1979",
+            "B) 1985",
+            "C) 1995",
+            "D) 2005",
+            "E) 2015"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La Policía Boliviana adoptó el Código de Conducta mediante la resolución:",
+        opciones: [
+            "A) 263/95",
+            "B) 043/2015",
+            "C) 552/2005",
+            "D) 101/2011",
+            "E) 1768/1997"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El artículo 1 del Código de Conducta de la Policía Boliviana establece:",
+        opciones: [
+            "A) Cumplir la misión y deberes según la ley",
+            "B) Usar la fuerza sin restricciones",
+            "C) Priorizar intereses personales sobre la ley",
+            "D) Actuar solo en situaciones de emergencia",
+            "E) Supervisar a otros funcionarios"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El artículo 2 establece que los funcionarios deben:",
+        opciones: [
+            "A) Proteger la dignidad humana y los derechos de todos",
+            "B) Actuar solo sobre indicaciones de superiores",
+            "C) Ignorar discriminaciones menores",
+            "D) Aplicar la ley arbitrariamente",
+            "E) Evitar el contacto con la comunidad"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El uso de la fuerza según el artículo 3 debe ser:",
+        opciones: [
+            "A) Solo cuando estrictamente necesario",
+            "B) Siempre como primera medida",
+            "C) Para cualquier infracción leve",
+            "D) Sin considerar proporcionalidad",
+            "E) Basado en intereses personales"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El artículo 4 sobre confidencialidad indica que la información debe ser:",
+        opciones: [
+            "A) Reservada salvo necesidades de justicia",
+            "B) Compartida con todos los ciudadanos",
+            "C) Usada para intereses personales",
+            "D) Publicada en medios de comunicación",
+            "E) Distribuida entre funcionarios solo"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El artículo 5 prohíbe:",
+        opciones: [
+            "A) Tortura y tratos crueles, inhumanos o degradantes",
+            "B) Uso de medios tecnológicos",
+            "C) Supervisión de internos",
+            "D) Uso de uniformes institucionales",
+            "E) Capacitación policial"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Según el artículo 6, los funcionarios deben:",
+        opciones: [
+            "A) Proteger la salud y brindar atención médica a personas bajo custodia",
+            "B) Limitar el contacto con detenidos",
+            "C) Aplicar la fuerza sin medida",
+            "D) Actuar solo en casos de emergencia",
+            "E) Dejar la atención médica a terceros"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El artículo 7 establece que los funcionarios deben:",
+        opciones: [
+            "A) Combatir la corrupción y no protegerla",
+            "B) Supervisar únicamente a civiles",
+            "C) Aplicar la ley solo ante delitos graves",
+            "D) Delegar funciones de control disciplinario",
+            "E) Ignorar conflictos menores"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El artículo 8 obliga a los funcionarios a:",
+        opciones: [
+            "A) Oponerse a toda vulneración del Código e informar a superiores",
+            "B) Aplicar el Código solo a nuevos miembros",
+            "C) Actuar según criterios personales",
+            "D) Evitar comunicar infracciones menores",
+            "E) Priorizar intereses institucionales sobre la ley"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El Código de Conducta de la Policía Boliviana se basa en:",
+        opciones: [
+            "A) Código de Conducta de la ONU de 1979",
+            "B) Reglamentos internos de 2010",
+            "C) Ley Penal 1768 de 1997",
+            "D) Declaración de Derechos Humanos de 1948",
+            "E) Estatuto del Funcionario Público 2027"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El respeto a la ética y la ley en la aplicación de la fuerza se fundamenta en:",
+        opciones: [
+            "A) Legalidad, necesidad y proporcionalidad",
+            "B) Preferencias personales del funcionario",
+            "C) Solo en la experiencia previa",
+            "D) Opinión de superiores inmediatos",
+            "E) Tradiciones culturales locales"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Una de las finalidades del Código de Conducta es:",
+        opciones: [
+            "A) Mejorar la calidad de vida de individuos y sociedad",
+            "B) Incrementar la autoridad del Estado sin límites",
+            "C) Evitar cualquier contacto con la comunidad",
+            "D) Reducir responsabilidades de los funcionarios",
+            "E) Limitar la información pública sobre delitos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Los imperativos éticos para la Policía Boliviana buscan:",
+        opciones: [
+            "A) Fortalecer la conducta y la imagen institucional",
+            "B) Limitar el servicio público a funciones básicas",
+            "C) Evitar sanciones disciplinarias",
+            "D) Priorizar intereses personales sobre el deber",
+            "E) Sustituir el Código de Conducta"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El honor policial según el texto se entiende como:",
+        opciones: [
+            "A) La virtud ética que obliga al cumplimiento del deber",
+            "B) La reputación de la comunidad",
+            "C) El poder institucional sobre ciudadanos",
+            "D) La capacitación en armamento",
+            "E) La jerarquía dentro del cuerpo policial"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El código de ética debe ser:",
+        opciones: [
+            "A) Obligatorio para todos los servidores desde el inicio de su actividad",
+            "B) Opcional según el puesto",
+            "C) Aplicable solo a funcionarios de alto rango",
+            "D) Recomendable según la conveniencia",
+            "E) Exclusivo para casos de emergencia"
+        ],
+        correcta: [0]
+    },
+
+    //-------BOLO 6 ---------------------------------------------------------------
+    {
+        texto: "Según el texto, ¿qué es la vulnerabilidad?",
+        opciones: [
+            "A) La capacidad de superar cualquier situación adversa",
+            "B) La cualidad de ser susceptible de ser lastimado física o moralmente",
+            "C) La protección legal que tienen ciertos grupos",
+            "D) La fortaleza social de un grupo",
+            "E) La estabilidad económica de una persona"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Quién se considera una persona vulnerable?",
+        opciones: [
+            "A) Alguien con acceso total a servicios públicos",
+            "B) Una persona con estabilidad laboral y económica",
+            "C) Aquella que no tiene condiciones adecuadas de calidad de vida o acceso a servicios",
+            "D) Persona adulta mayor con ingresos",
+            "E) Toda persona con educación universitaria"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "La vulnerabilidad social se caracteriza por:",
+        opciones: [
+            "A) Desigualdad de oportunidades y riesgo de marginalidad",
+            "B) Acceso igualitario a trabajos remunerados",
+            "C) Mayor participación política",
+            "D) Exclusión de grupos minoritarios",
+            "E) Estabilidad económica garantizada"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál de los siguientes NO es un ejemplo de limitación hacia grupos vulnerables?",
+        opciones: [
+            "A) Denegar información sobre derechos",
+            "B) Limitar servicios médicos",
+            "C) Participación plena en la educación",
+            "D) Impedir ocupar cargos laborales",
+            "E) Negar participación en la sociedad"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Los niños, niñas y adolescentes son considerados vulnerables porque:",
+        opciones: [
+            "A) Son adultos en desarrollo",
+            "B) Presentan riesgo si no están acompañados por un adulto",
+            "C) Siempre tienen ingresos propios",
+            "D) Pueden tomar decisiones independientes",
+            "E) Poseen protección integral automática"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Ley 548 en Bolivia regula:",
+        opciones: [
+            "A) La protección de personas adultas mayores",
+            "B) Derechos, deberes y protección de NNA",
+            "C) Derechos de personas con discapacidad",
+            "D) Protección de pueblos indígenas",
+            "E) Derechos laborales generales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Según la Constitución boliviana, el interés superior del NNA implica:",
+        opciones: [
+            "A) Priorizar sus derechos y protección sobre cualquier otro interés",
+            "B) Garantizar empleo a sus padres",
+            "C) Limitar la educación a secundaria",
+            "D) Exclusión de la salud pública",
+            "E) Solo proteger de violencia física"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Principio 5 de la Declaración de los Derechos del Niño señala:",
+        opciones: [
+            "A) Derecho a la nacionalidad",
+            "B) Educación y tratamiento especial para niños con discapacidad",
+            "C) Protección contra explotación laboral",
+            "D) Participación en política",
+            "E) Derecho a recreación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La UNICEF en Bolivia trabaja principalmente en:",
+        opciones: [
+            "A) Proyectos económicos para adultos mayores",
+            "B) Protección integral de NNA y apoyo a mujeres y pueblos indígenas",
+            "C) Aplicación de leyes de identidad de género",
+            "D) Política internacional de seguridad",
+            "E) Capacitación militar"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Ley 348 en Bolivia busca:",
+        opciones: [
+            "A) Garantizar vida libre de violencia para mujeres",
+            "B) Regular pensiones de adultos mayores",
+            "C) Establecer derechos de NNA",
+            "D) Definir medidas para pueblos indígenas",
+            "E) Garantizar la educación universitaria"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La Ley 243 tiene como objetivo:",
+        opciones: [
+            "A) Erradicar violencia política hacia mujeres",
+            "B) Proteger adultos mayores",
+            "C) Defender a personas con discapacidad",
+            "D) Regular NNA en adopciones",
+            "E) Garantizar educación en zonas rurales"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Art. 47 de la CPE boliviana establece:",
+        opciones: [
+            "A) Prioridad del interés superior del niño",
+            "B) Igualdad y equidad de oportunidades laborales para mujeres",
+            "C) Derechos de personas privadas de libertad",
+            "D) Derechos de pueblos indígenas",
+            "E) Protección de personas LGBTI+"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Según la OMS, se considera adulto mayor a las personas de:",
+        opciones: [
+            "A) 50 a 65 años",
+            "B) 66 a 79 años",
+            "C) 60 a 70 años",
+            "D) 80 en adelante",
+            "E) 40 a 59 años"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Ley 369 en Bolivia protege:",
+        opciones: [
+            "A) Personas con discapacidad",
+            "B) Adultos mayores",
+            "C) NNA",
+            "D) Mujeres víctimas de violencia",
+            "E) Pueblos indígenas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Ley 223 está dirigida a:",
+        opciones: [
+            "A) Personas privadas de libertad",
+            "B) Personas con discapacidad",
+            "C) Mujeres víctimas de acoso",
+            "D) Adultos mayores",
+            "E) NNA"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Convención Interamericana sobre Protección de Adultos Mayores garantiza:",
+        opciones: [
+            "A) Derechos y protección contra abandono y maltrato",
+            "B) Solo acceso a pensiones",
+            "C) Protección laboral exclusiva",
+            "D) Educación primaria gratuita",
+            "E) Servicios de salud especiales"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Las personas con discapacidad según la CPE boliviana:",
+        opciones: [
+            "A) Son solo quienes tienen movilidad reducida",
+            "B) Tienen derecho a protección, salud y educación inclusiva",
+            "C) No tienen derechos laborales",
+            "D) No pueden participar en la sociedad",
+            "E) Solo reciben beneficios monetarios"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Ley 807 en Bolivia regula:",
+        opciones: [
+            "A) Derechos de personas adultas mayores",
+            "B) Identidad de género para personas trans",
+            "C) Protección de pueblos indígenas",
+            "D) Derechos de NNA",
+            "E) Seguridad laboral de mujeres"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Principio 1 de Yogyakarta establece:",
+        opciones: [
+            "A) Derecho al goce universal de derechos humanos sin discriminación",
+            "B) Educación obligatoria hasta secundaria",
+            "C) Protección de adultos mayores",
+            "D) Acceso a salud solo para mujeres",
+            "E) Participación política exclusiva para hombres"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Según la CPE, las personas privadas de libertad:",
+        opciones: [
+            "A) Pierden todos sus derechos humanos",
+            "B) Conservan su dignidad y derechos no limitados por el delito",
+            "C) No pueden comunicarse con sus familias",
+            "D) Son excluidas del trabajo y educación",
+            "E) Solo reciben visitas limitadas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Las Reglas Mandela buscan:",
+        opciones: [
+            "A) Estandarizar trato a reclusos y centros penitenciarios",
+            "B) Limitar la comunicación de reclusos",
+            "C) Reducir penas sin justificación",
+            "D) Excluir derechos educativos en cárceles",
+            "E) Aplicar tortura para control social"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Se considera víctima de abuso de poder a quien:",
+        opciones: [
+            "A) Recibe un trato justo por autoridades",
+            "B) Sufre actos arbitrarios o injustos de una autoridad",
+            "C) Cumple leyes correctamente",
+            "D) Tiene estabilidad económica",
+            "E) Accede a servicios públicos"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Un ejemplo de abuso de poder es:",
+        opciones: [
+            "A) Prevaricato",
+            "B) Participación en elecciones",
+            "C) Educación de calidad",
+            "D) Trabajo remunerado",
+            "E) Atención médica oportuna"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Los pueblos indígenas originarios campesinos y afrodescendientes:",
+        opciones: [
+            "A) No están reconocidos en la CPE",
+            "B) Tienen derechos y protección específicos",
+            "C) Solo tienen protección laboral",
+            "D) No pueden participar en política",
+            "E) Solo reciben educación básica"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Ley 450 de Bolivia protege:",
+        opciones: [
+            "A) Mujeres víctimas de violencia",
+            "B) Pueblos indígenas en alta vulnerabilidad",
+            "C) Adultos mayores",
+            "D) Personas con discapacidad",
+            "E) Privados de libertad"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La Declaración de Naciones Unidas sobre los Derechos de los Pueblos Indígenas reconoce:",
+        opciones: [
+            "A) Exclusivamente derechos laborales",
+            "B) Derechos libres, sin discriminación y protección de recursos",
+            "C) Solo educación primaria obligatoria",
+            "D) Derechos de adultos mayores",
+            "E) Protección de NNA únicamente"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Las personas LGBTI+ en Bolivia:",
+        opciones: [
+            "A) No tienen protección alguna",
+            "B) Pueden cambiar su nombre y sexo legalmente según Ley 807",
+            "C) Solo acceden a salud básica",
+            "D) No pueden participar en política",
+            "E) Tienen derechos solo a nivel municipal"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Los Principios de Yogyakarta aseguran:",
+        opciones: [
+            "A) Derechos humanos universales sin discriminación por orientación sexual o identidad de género",
+            "B) Educación obligatoria solo para heterosexuales",
+            "C) Exclusión laboral de personas LGBTI+",
+            "D) Derecho a votar restringido",
+            "E) Protección solo en casos de emergencia"
+        ],
+        correcta: [0]
+    },
+    //------------BOLO 7 -----------------------------------------------
+
+    {
+        texto: "El uso de la fuerza por parte de la policía debe ser:",
+        opciones: [
+            "A) Inmediato e ilimitado",
+            "B) Lícito, legal y profesional",
+            "C) Arbitrario y discrecional",
+            "D) Solo con armas de fuego",
+            "E) Exclusivo para delitos graves"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso innecesario de la fuerza afecta principalmente:",
+        opciones: [
+            "A) La relación entre la policía y la comunidad",
+            "B) La eficacia de los arrestos",
+            "C) La reputación de los jueces",
+            "D) La capacitación policial",
+            "E) El armamento disponible"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El principio de legalidad implica que:",
+        opciones: [
+            "A) El policía actúa según su criterio personal",
+            "B) Los medios y métodos utilizados deben ser legales",
+            "C) La intervención puede ser arbitraria si el objetivo es bueno",
+            "D) Solo aplica a policías de alto rango",
+            "E) Se prioriza la rapidez sobre la ley"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El principio de necesidad en el uso de la fuerza indica:",
+        opciones: [
+            "A) Emplear fuerza siempre que se desee",
+            "B) Utilizar fuerza solo si no hay otra manera de cumplir el objetivo legal",
+            "C) Aplicar fuerza para demostrar autoridad",
+            "D) Usar fuerza en todos los procedimientos",
+            "E) Priorizar la fuerza sobre la negociación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El principio de proporcionalidad se refiere a:",
+        opciones: [
+            "A) Igualar la fuerza del policía con la resistencia del sospechoso",
+            "B) Evaluar la gravedad de la amenaza y ajustar el nivel de fuerza",
+            "C) Aplicar fuerza máxima en todos los casos",
+            "D) Evitar el uso de fuerza menos letal",
+            "E) Actuar sin supervisión"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La responsabilidad en el uso de la fuerza recae principalmente en:",
+        opciones: [
+            "A) El Estado únicamente",
+            "B) Los oficiales individuales y sus superiores",
+            "C) La comunidad",
+            "D) Los testigos",
+            "E) La prensa"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El principio de precaución indica que el policía debe:",
+        opciones: [
+            "A) Actuar siempre de manera agresiva",
+            "B) Tomar medidas para prevenir lesiones a todos los involucrados",
+            "C) Ignorar riesgos menores",
+            "D) Emplear la fuerza máxima desde el inicio",
+            "E) Evitar la capacitación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La no discriminación significa que los policías:",
+        opciones: [
+            "A) Pueden tratar diferente según raza o religión",
+            "B) Deben tratar a todas las personas con igualdad y sin sesgos",
+            "C) Solo deben proteger a personas de alto rango",
+            "D) Aplican normas solo en emergencias",
+            "E) Se enfocan únicamente en delitos graves"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso diferenciado y progresivo de la fuerza implica:",
+        opciones: [
+            "A) Usar siempre la máxima fuerza desde el inicio",
+            "B) Adaptar la respuesta policial al nivel de resistencia del sospechoso",
+            "C) Evitar cualquier forma de fuerza",
+            "D) Aplicar solo fuerza potencialmente letal",
+            "E) Ignorar la verbalización"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "En situaciones de riesgo, la prioridad principal en el uso de la fuerza es:",
+        opciones: [
+            "A) Seguridad del sospechoso",
+            "B) Seguridad del público",
+            "C) Seguridad del equipo policial",
+            "D) Seguridad de los testigos",
+            "E) Seguridad de los vehículos"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Las armas de impacto, químicas y dispositivos de energía conducida son ejemplos de:",
+        opciones: [
+            "A) Fuerza letal",
+            "B) Fuerza menos letal",
+            "C) Violencia",
+            "D) Equipamiento prohibido",
+            "E) Fuerza arbitraria"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La resistencia activa pasiva se refiere a:",
+        opciones: [
+            "A) Cooperación total con el policía",
+            "B) Oposición física al control policial sin agredir",
+            "C) Agresión letal inmediata",
+            "D) Uso de armas de fuego",
+            "E) Retiro táctico"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El nivel preventivo de uso de la fuerza incluye:",
+        opciones: [
+            "A) Control físico y técnicas defensivas",
+            "B) Presencia policial y verbalización",
+            "C) Uso de armas letales",
+            "D) Repliegue táctico",
+            "E) Solo la supervisión de superiores"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El nivel reactivo de uso de la fuerza implica:",
+        opciones: [
+            "A) Presencia policial",
+            "B) Comunicación y verbalización únicamente",
+            "C) Control de contacto y físico, tácticas defensivas y fuerza letal si es necesaria",
+            "D) Solo repliegue táctico",
+            "E) Actuar sin entrenamiento"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "La fuerza potencialmente letal se utiliza:",
+        opciones: [
+            "A) Solo para intimidar",
+            "B) Cuando el sospechoso representa un peligro real e inminente para la vida",
+            "C) En todas las detenciones",
+            "D) Para hacer cumplir reglas menores",
+            "E) De manera indiscriminada"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El repliegue táctico se usa cuando:",
+        opciones: [
+            "A) La policía no desea intervenir",
+            "B) La intervención podría aumentar el conflicto o hay condiciones tácticas desfavorables",
+            "C) Se quiere perder autoridad",
+            "D) Solo se quiere intimidar al sospechoso",
+            "E) No hay supervisión"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El triángulo de la fuerza potencialmente letal incluye:",
+        opciones: [
+            "A) Legalidad, necesidad y proporcionalidad",
+            "B) Habilidad, oportunidad y riesgo",
+            "C) Precaución, ética y entrenamiento",
+            "D) Policía, público y sospechoso",
+            "E) Supervisión, control y evaluación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La habilidad en el triángulo de fuerza potencialmente letal se refiere a:",
+        opciones: [
+            "A) Capacidad del policía para usar armas",
+            "B) Capacidad del sospechoso para causar daño grave",
+            "C) Nivel de entrenamiento policial",
+            "D) Supervisión de la intervención",
+            "E) Número de testigos"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La oportunidad en el triángulo de fuerza potencialmente letal significa:",
+        opciones: [
+            "A) La posibilidad del sospechoso de usar su habilidad para causar daño",
+            "B) Tiempo disponible para negociar",
+            "C) Cantidad de policías presentes",
+            "D) Número de civiles cercanos",
+            "E) Capacidad de comunicación"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El riesgo en el triángulo de fuerza potencialmente letal implica:",
+        opciones: [
+            "A) Peligro real e inminente para la vida del policía o terceros",
+            "B) Riesgo administrativo",
+            "C) Riesgo de perder reputación",
+            "D) Riesgo económico",
+            "E) Riesgo legal solo"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La coordinación motora fina se ve afectada por:",
+        opciones: [
+            "A) Bajo estrés",
+            "B) Alto estrés durante situaciones de supervivencia",
+            "C) Entrenamiento constante",
+            "D) Supervisión adecuada",
+            "E) Presencia policial"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La coordinación motora compleja incluye:",
+        opciones: [
+            "A) Solo movimiento de piernas",
+            "B) Coordinación ojo-mano, tiempo de reacción y equilibrio",
+            "C) Presencia policial",
+            "D) Uso de armas de fuego",
+            "E) Supervisión del superior"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La respiración táctica sirve para:",
+        opciones: [
+            "A) Aumentar la adrenalina",
+            "B) Controlar el ritmo cardíaco y reducir el estrés",
+            "C) Mejorar la velocidad de carrera",
+            "D) Desarrollar fuerza muscular",
+            "E) Evitar la verbalización"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso de la fuerza nunca debe confundirse con:",
+        opciones: [
+            "A) Protección",
+            "B) Violencia",
+            "C) Supervisión",
+            "D) Presencia policial",
+            "E) Ética"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El objetivo legal del uso de la fuerza es:",
+        opciones: [
+            "A) Castigar al sospechoso",
+            "B) Alcanzar un objetivo legítimo dentro de la ley",
+            "C) Mostrar autoridad",
+            "D) Imponer disciplina",
+            "E) Evitar denuncias"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El control de contacto y control físico se emplea para:",
+        opciones: [
+            "A) Detener amenazas pasivas y activas de forma segura",
+            "B) Ejercer autoridad sin acción",
+            "C) Solo para amenazas letales",
+            "D) Presencia policial",
+            "E) Negociación verbal"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Durante la intervención policial, la verbalización se usa para:",
+        opciones: [
+            "A) Amenazar al sospechoso",
+            "B) Facilitar el control sin usar fuerza",
+            "C) Evitar la supervisión",
+            "D) Reducir la responsabilidad",
+            "E) Demostrar superioridad"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La fuerza proporcional se define como:",
+        opciones: [
+            "A) Uso de fuerza mínima sin importar la amenaza",
+            "B) Equilibrio entre la gravedad de la amenaza y la fuerza utilizada",
+            "C) Uso de fuerza máxima ante cualquier infracción",
+            "D) Aplicación de fuerza solo por superiores",
+            "E) Empleo indiscriminado de armas"
+        ],
+        correcta: [1]
+    },
+    //------ BOLO 8 -----------------------------------------------------------------------------
+    {
+        texto: "Los 'medios de policía' incluyen los siguientes elementos, excepto:",
+        opciones: [
+            "A) Manillas",
+            "B) Linterna táctica",
+            "C) Arma de fuego y munición",
+            "D) Dispositivo antidisturbios",
+            "E) Bastón policial PR-24"
+        ],
+        correcta: [3]
+    },
+    {
+        texto: "El equipo policial básico debe portarse:",
+        opciones: [
+            "A) Solo en mochilas",
+            "B) En la armadura o fornitura policial con control de seguridad",
+            "C) En cualquier bolsillo",
+            "D) Dentro del vehículo policial",
+            "E) Solo en fundas tácticas especiales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿Cuál es la función principal de las manillas en la intervención policial?",
+        opciones: [
+            "A) Intimidar al sospechoso",
+            "B) Neutralizar la acción agresiva y permitir la conducción del infractor",
+            "C) Infligir dolor para controlar al agresor",
+            "D) Garantizar una inmovilización permanente",
+            "E) Sustituir el uso de armas de fuego"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Al enmanillar a un sospechoso, la posición correcta de las manos es:",
+        opciones: [
+            "A) Frente al cuerpo, palmas hacia adentro",
+            "B) Atrás del cuerpo, palmas hacia afuera",
+            "C) Frente al cuerpo, palmas hacia afuera",
+            "D) Atrás del cuerpo, palmas hacia adentro",
+            "E) Libre según la situación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso de gas en aerosol (Spray OC) se considera:",
+        opciones: [
+            "A) Un arma letal",
+            "B) Una herramienta de defensa menos letal",
+            "C) Un método de intimidación",
+            "D) Una técnica de castigo",
+            "E) Un reemplazo de manillas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El alcance efectivo de un spray personal es aproximadamente:",
+        opciones: [
+            "A) 0.5 metros",
+            "B) 2 a 3 metros",
+            "C) 5 a 7 metros",
+            "D) 10 metros",
+            "E) 15 metros"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El bastón policial PR-24 se utiliza principalmente para:",
+        opciones: [
+            "A) Castigar a los infractores",
+            "B) Defensa personal y establecer un espacio de seguridad",
+            "C) Romper objetos durante intervenciones",
+            "D) Disuadir verbalmente al sospechoso",
+            "E) Sustituir el arma de fuego"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El bastón PR-24 puede resistir aproximadamente hasta:",
+        opciones: [
+            "A) 500 kg",
+            "B) 1.000 kg",
+            "C) 3.000 kg",
+            "D) 6.000 kg",
+            "E) 10.000 kg"
+        ],
+        correcta: [3]
+    },
+    {
+        texto: "Las regiones más vulnerables al uso del bastón PR-24 incluyen, excepto:",
+        opciones: [
+            "A) Zona hepática",
+            "B) Plexo solar",
+            "C) Antebrazo superficial",
+            "D) Zona renal",
+            "E) Región del cuero cabelludo"
+        ],
+        correcta: [4]
+    },
+    {
+        texto: "El arma de fuego reglamentaria de dotación personal puede ser:",
+        opciones: [
+            "A) Revólver calibre 38 o pistola calibre 9mm",
+            "B) Escopeta calibre 12",
+            "C) Pistola calibre 45",
+            "D) Rifle semiautomático",
+            "E) Solo pistola calibre 22"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El objetivo del disparo policial es:",
+        opciones: [
+            "A) Asustar al sospechoso",
+            "B) Interrumpir una agresión o amenaza inminente",
+            "C) Desarmar siempre al infractor",
+            "D) Mostrar autoridad",
+            "E) Herir para incapacitar permanentemente"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Al disparar un arma de fuego, se debe considerar:",
+        opciones: [
+            "A) Solo la velocidad de reacción",
+            "B) El entorno, seguridad de terceros y principios de legalidad, necesidad y proporcionalidad",
+            "C) Solo el objetivo de neutralizar al agresor",
+            "D) Evitar el uso de munición reglamentaria",
+            "E) Disparar siempre a la cabeza"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La pistola eléctrica (Taser) produce:",
+        opciones: [
+            "A) Lesiones permanentes",
+            "B) Descargas eléctricas que incapacitan temporalmente al sujeto",
+            "C) Efectos químicos similares al gas OC",
+            "D) Golpes contundentes",
+            "E) Quemaduras graves"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La posición del cerrojo de las manillas debe estar siempre:",
+        opciones: [
+            "A) Hacia abajo",
+            "B) Hacia arriba",
+            "C) Hacia el lado derecho",
+            "D) Hacia el lado izquierdo",
+            "E) Depende de la situación"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El gas en aerosol no debe aplicarse:",
+        opciones: [
+            "A) Sobre el pecho del agresor",
+            "B) En lugares cerrados o contra el viento",
+            "C) A distancia superior a 3 metros",
+            "D) Sobre un solo objetivo",
+            "E) Si el sospechoso está armado"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El primer efecto del spray OC sobre la víctima incluye:",
+        opciones: [
+            "A) Hemorragia intensa",
+            "B) Escozor en piel, ojos y vías respiratorias",
+            "C) Pérdida permanente de visión",
+            "D) Paralización inmediata",
+            "E) Dolor localizado sin irritación ocular"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El bastón PR-24 se originó como:",
+        opciones: [
+            "A) Un arma de fuego adaptada",
+            "B) Un freno de rueda de piedra de Okinawa",
+            "C) Una lanza agrícola",
+            "D) Una herramienta de rescate de bomberos",
+            "E) Un accesorio de motocicletas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La capacitación inicial para portar armas de fuego incluye:",
+        opciones: [
+            "A) Solo teoría",
+            "B) Práctica, ejercicios simulados y normas de seguridad",
+            "C) Uso en servicio sin entrenamiento previo",
+            "D) Entrenamiento físico únicamente",
+            "E) Examen psicológico solamente"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "En el disparo policial, la región central del cuerpo del agresor es prioritaria porque:",
+        opciones: [
+            "A) Minimiza lesiones",
+            "B) Garantiza neutralización efectiva",
+            "C) Evita la necesidad de repetir disparos",
+            "D) Permite apuntar a zonas menos críticas",
+            "E) Es legalmente obligatoria"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Al disparar un arma de fuego, el policía debe:",
+        opciones: [
+            "A) Mantener la misma funda siempre y practicar sin mirar",
+            "B) Cambiar de funda según la situación",
+            "C) Utilizar fundas tácticas complejas",
+            "D) No portar munición completa",
+            "E) Disparar solo en lugares cerrados"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El uso de armas de fuego fuera de la ley puede derivar en:",
+        opciones: [
+            "A) Procedimiento administrativo y juicio penal",
+            "B) Solo sanción administrativa",
+            "C) Reprimenda verbal",
+            "D) Capacitación adicional",
+            "E) Ninguna consecuencia"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El número recomendado de disparos para neutralizar una agresión según estudios balísticos es:",
+        opciones: [
+            "A) Uno",
+            "B) Dos en rápida secuencia",
+            "C) Tres consecutivos",
+            "D) Cuatro como mínimo",
+            "E) Solo uno si es cabeza"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El spray OC no inmoviliza al agresor por sí mismo; por eso es importante:",
+        opciones: [
+            "A) Utilizarlo en combinación con inmovilización manual",
+            "B) Aplicarlo repetidamente hasta el cansancio",
+            "C) Dirigirlo siempre a la cara",
+            "D) Usarlo solo en lugares cerrados",
+            "E) Emplearlo solo como amenaza"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Al portar un arma de fuego, nunca se debe:",
+        opciones: [
+            "A) Verificar que está descargada al recogerla",
+            "B) Apuntar hacia alguien sin intención de disparar",
+            "C) Mantener el dedo fuera del disparador hasta disparar",
+            "D) Practicar en campo de tiro",
+            "E) Asegurarse de la munición reglamentaria"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Los dispositivos de energía conducida son considerados:",
+        opciones: [
+            "A) Armas letales",
+            "B) Armas menos letales que incapacitan temporalmente",
+            "C) Sustitutos de gas OC",
+            "D) Armas de fuego alternas",
+            "E) Útiles solo para entrenamiento"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El arma de fuego debe llevarse cargada porque:",
+        opciones: [
+            "A) Es obligatorio por ley",
+            "B) Puede ser fatal llegar desarmado ante un ataque",
+            "C) Mejora la puntería",
+            "D) Evita lesiones al sospechoso",
+            "E) Sustituye el bastón PR-24"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La correcta utilización de las manillas requiere:",
+        opciones: [
+            "A) Lesionar al sospechoso para controlarlo",
+            "B) Presionar sin golpear y verificar ajuste",
+            "C) Usarlas como instrumento de humillación",
+            "D) Aplicarlas solo en mayores de edad",
+            "E) Usarlas para impedir siempre la fuga permanentemente"
+        ],
+        correcta: [1]
+    },
+    // ----- BOLO 9 -----------------------------------------------------------------------------
+    {
+        texto: "¿Cuál es el objetivo principal del uso diferenciado de la fuerza por la policía?",
+        opciones: [
+            "A) Imponer autoridad a toda costa",
+            "B) Controlar la situación respetando legalidad, necesidad y proporcionalidad",
+            "C) Castigar a los infractores independientemente de la gravedad",
+            "D) Generar miedo en la población",
+            "E) Evitar la participación de testigos"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso de la fuerza debe aplicarse de manera:",
+        opciones: [
+            "A) Arbitraria y rápida",
+            "B) Solo cuando la situación es peligrosa",
+            "C) Legal, legítima y profesional",
+            "D) Basada en la opinión del jefe inmediato",
+            "E) Según la presión social"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Según los principios policiales, la fuerza debe ser la última opción del policía. ¿Cuál principio establece esto?",
+        opciones: [
+            "A) Legalidad",
+            "B) Necesidad",
+            "C) Proporcionalidad",
+            "D) Ética profesional",
+            "E) Seguridad pública"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El principio de proporcionalidad implica:",
+        opciones: [
+            "A) La fuerza debe ser equivalente a la agresión o resistencia",
+            "B) La policía puede usar fuerza letal sin restricciones",
+            "C) La fuerza debe exceder la amenaza",
+            "D) Solo se aplica cuando hay armas de fuego presentes",
+            "E) Se ajusta a la opinión de la multitud"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La diferencia entre fuerza y violencia es que:",
+        opciones: [
+            "A) Fuerza es arbitraria; violencia es controlada",
+            "B) Fuerza es controlada y legal; violencia es excesiva e ilegal",
+            "C) No hay diferencia, ambos son sinónimos",
+            "D) Fuerza se aplica solo a multitudes; violencia a individuos",
+            "E) Fuerza implica armas; violencia implica contacto físico"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Código de Conducta para Funcionarios Policiales aprobado por la ONU se estableció en:",
+        opciones: [
+            "A) 1980",
+            "B) 1979",
+            "C) 1990",
+            "D) 1985",
+            "E) 2000"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Los Principios Básicos sobre el uso de la fuerza y armas de fuego se adoptaron en:",
+        opciones: [
+            "A) La Habana, 1990",
+            "B) Nueva York, 1995",
+            "C) Ginebra, 1980",
+            "D) París, 1985",
+            "E) Tokio, 1992"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "¿Cuál es la prioridad principal al usar fuerza policial en una multitud?",
+        opciones: [
+            "A) Seguridad del público ajeno al conflicto",
+            "B) Mostrar autoridad",
+            "C) Castigar a los manifestantes",
+            "D) Dispersar rápido la multitud",
+            "E) Evitar daños materiales"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "En la intervención policial, el lenguaje corporal se utiliza para:",
+        opciones: [
+            "A) Mostrar fuerza física únicamente",
+            "B) Generar impacto psicológico y disuasión",
+            "C) Ignorar a la multitud",
+            "D) Aumentar miedo sin control",
+            "E) Evitar el uso de armas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El lenguaje verbal en control de multitudes busca:",
+        opciones: [
+            "A) Amenazar a los manifestantes",
+            "B) Facilitar el control mediante comunicación clara y cortés",
+            "C) Confundir a la multitud",
+            "D) Imponer autoridad sin diálogo",
+            "E) Mantener el silencio total"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La persuasión se entiende como:",
+        opciones: [
+            "A) Uso de la fuerza para controlar la situación",
+            "B) Inducir a una persona a modificar su actitud voluntariamente",
+            "C) Amenazar con sanciones",
+            "D) Arrestar a la persona inmediatamente",
+            "E) Ignorar la resistencia de la multitud"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La mediación consiste en:",
+        opciones: [
+            "A) Forzar el cumplimiento de la ley",
+            "B) Crear y evaluar opciones para resolver un conflicto",
+            "C) Usar armas no letales",
+            "D) Dispersar a la multitud rápidamente",
+            "E) Tomar decisiones sin consenso"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El control de contacto se refiere a:",
+        opciones: [
+            "A) Uso de fuerza letal",
+            "B) Mantener bajo control a la multitud sin causar dolor",
+            "C) Negociar acuerdos",
+            "D) Uso de vehículos antidisturbios únicamente",
+            "E) Ataque preventivo"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El control físico antidisturbios inicia:",
+        opciones: [
+            "A) Niveles pasivos de resistencia",
+            "B) Niveles activos de uso de la fuerza",
+            "C) La disuasión verbal",
+            "D) La negociación",
+            "E) La dispersión pacífica"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Defensa menos que letal se refiere a:",
+        opciones: [
+            "A) Uso de armas de fuego",
+            "B) Uso de tecnologías y medios no letales para neutralizar agresión",
+            "C) Arresto sin justificación",
+            "D) Amenaza verbal",
+            "E) Ignorar la resistencia"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso de gas en control de multitudes debe cumplir:",
+        opciones: [
+            "A) Dispersar en espacios cerrados",
+            "B) Evitar concentración excesiva y respetar distancias de seguridad",
+            "C) Usarse de manera indiscriminada",
+            "D) Usarse únicamente en hospitales",
+            "E) Generar pánico"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Defensa potencialmente letal implica:",
+        opciones: [
+            "A) Uso indiscriminado de armas de fuego",
+            "B) Uso selectivo de armas de fuego frente a peligro real e inminente",
+            "C) Disuasión verbal solamente",
+            "D) Negociación obligatoria",
+            "E) Ignorar resistencia"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El uso diferenciado de la fuerza se basa en:",
+        opciones: [
+            "A) La actitud de la multitud y el nivel de resistencia",
+            "B) La opinión del jefe de turno",
+            "C) Las preferencias del policía",
+            "D) La presión mediática",
+            "E) La tradición policial"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "En el modelo de uso de la fuerza, las medidas preventivas incluyen:",
+        opciones: [
+            "A) Empleo inmediato de fuerza letal",
+            "B) Lenguaje verbal, corporal y técnicas de disuasión",
+            "C) Ignorar comportamientos agresivos",
+            "D) Dispersión sin advertencia",
+            "E) Eliminación de objetos personales de la multitud"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El bastón policial PR-24 se utiliza según:",
+        opciones: [
+            "A) Situación y circunstancias específicas",
+            "B) Siempre que se quiera",
+            "C) Para amenazar solo",
+            "D) Sustituye armas de fuego",
+            "E) Para dispersión masiva sin control"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El control mediante canes se usa principalmente para:",
+        opciones: [
+            "A) Amenazar a todos los presentes",
+            "B) Impacto psicológico y control de personas agresivas",
+            "C) Sustituir a la policía en patrullas",
+            "D) Dispersión de multitudes sin comunicación",
+            "E) Ataques preventivos a distancia"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Durante las operaciones, ¿cuándo debe cesar el uso de la fuerza?",
+        opciones: [
+            "A) Al dispersarse la multitud",
+            "B) Al cese de la resistencia o violencia",
+            "C) Después de un tiempo fijo de intervención",
+            "D) Cuando el jefe de turno lo indique sin evaluar la situación",
+            "E) Nunca"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Las investigaciones y sanciones por uso excesivo de fuerza son importantes para:",
+        opciones: [
+            "A) Castigar al policía solamente",
+            "B) Mantener la legitimidad y confianza en la institución policial",
+            "C) Aumentar el miedo en la población",
+            "D) Evitar que la policía intervenga",
+            "E) Mejorar la eficiencia de la fuerza"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La capacitación en resolución pacífica de conflictos incluye:",
+        opciones: [
+            "A) Técnicas de disuasión, negociación y mediación",
+            "B) Uso de fuerza letal desde el inicio",
+            "C) Ignorar al infractor",
+            "D) Uso indiscriminado de gas",
+            "E) Eliminación de líderes de la multitud"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La seguridad en la intervención policial debe priorizar:",
+        opciones: [
+            "A) Seguridad de policías, público y agresores",
+            "B) Solo la seguridad del policía",
+            "C) Solo la seguridad del público",
+            "D) Solo la neutralización de agresores",
+            "E) Mantener la percepción de control sin acción"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El objetivo de advertir antes de usar fuerza letal es:",
+        opciones: [
+            "A) Cumplir formalidades",
+            "B) Permitir a la persona cesar su conducta y evitar riesgo",
+            "C) Mostrar autoridad",
+            "D) Aumentar presión sobre la multitud",
+            "E) Ignorar protocolos legales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La documentación de uso de fuerza incluye:",
+        opciones: [
+            "A) Solo la identidad del policía",
+            "B) Fecha, hora, lugar, fundamentos de legalidad, equipo y consecuencias",
+            "C) Solo el material empleado",
+            "D) Solo la duración de la intervención",
+            "E) Solo las órdenes impartidas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Los medios incapacitantes no letales se utilizan para:",
+        opciones: [
+            "A) Neutralizar agresión sin causar lesiones graves o muerte",
+            "B) Sustituir armas de fuego letales siempre",
+            "C) Castigar a infractores leves",
+            "D) Aumentar miedo sin control",
+            "E) Dispersar a toda la multitud sin criterio"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El nivel pasivo de resistencia incluye:",
+        opciones: [
+            "A) Cooperadora y no cooperadora sin agresión física",
+            "B) Resistencia física y agresión menos que letal",
+            "C) Agresión letal",
+            "D) Uso de fuerza letal",
+            "E) Ataque indiscriminado"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La agresión activa menos que letal se caracteriza por:",
+        opciones: [
+            "A) Amenazar con armas de fuego",
+            "B) Ataque físico sin riesgo de lesiones graves o muerte",
+            "C) Desobediencia verbal sin resistencia física",
+            "D) Cooperación total",
+            "E) Cumplimiento de órdenes policiales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "La agresión letal se define como:",
+        opciones: [
+            "A) Ataque verbal solo",
+            "B) Acción que pone en peligro real e inminente de lesiones graves o muerte",
+            "C) Desobediencia sin riesgo físico",
+            "D) Resistencia pasiva",
+            "E) Cumplimiento parcial de órdenes"
+        ],
+        correcta: [1]
+    },
+    // ------ BOLO 10 -----------------------------------------
+    {
+        texto: "El Protocolo de Estambul fue creado como un manual para:",
+        opciones: [
+            "A) Mejorar técnicas policiales en conflictos armados",
+            "B) Investigar y documentar tortura y tratos crueles",
+            "C) Capacitar a militares en combate internacional",
+            "D) Regular la extradición entre Estados",
+            "E) Definir sanciones penales internas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "¿En qué año se configuró el Protocolo de Estambul en la ONU?",
+        opciones: [
+            "A) 1998",
+            "B) 2004",
+            "C) 2010",
+            "D) 2000",
+            "E) 1995"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Según el Derecho Internacional Humanitario, ¿qué tipo de conflictos regula el Protocolo de Ginebra?",
+        opciones: [
+            "A) Solo conflictos internacionales",
+            "B) Conflictos internos e internacionales",
+            "C) Exclusivamente revoluciones",
+            "D) Conflictos diplomáticos",
+            "E) Ninguno de los anteriores"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Una de las obligaciones para prevenir la tortura incluye:",
+        opciones: [
+            "A) Expulsar a los refugiados de los Estados de origen",
+            "B) Penalizar todo acto de tortura y complicidad",
+            "C) Permitir declaraciones obtenidas por tortura",
+            "D) Ignorar la formación profesional sobre tortura",
+            "E) Reducir investigaciones judiciales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Comité contra la Tortura se compone de:",
+        opciones: [
+            "A) 15 expertos elegidos por la Asamblea General",
+            "B) 10 expertos seleccionados por el Secretario General de la ONU",
+            "C) 20 expertos internacionales",
+            "D) Representantes de los Estados miembros",
+            "E) 5 expertos con antecedentes militares"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Relator Especial sobre cuestiones de tortura tiene como función:",
+        opciones: [
+            "A) Recibir información creíble y responder sin demora",
+            "B) Aprobar tratados internacionales",
+            "C) Coordinar operaciones militares",
+            "D) Sancionar judicialmente a los torturadores",
+            "E) Representar a víctimas en juicios civiles"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El Protocolo de Minnesota se relaciona con:",
+        opciones: [
+            "A) Investigación de ejecuciones extralegales",
+            "B) Regulación de conflictos armados internacionales",
+            "C) Prevención de desapariciones forzadas históricas",
+            "D) Elaboración de tratados de extradición",
+            "E) Capacitación policial en derechos humanos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El derecho a la vida se considera:",
+        opciones: [
+            "A) Secundario frente a la seguridad del Estado",
+            "B) Fundamental y de cumplimiento prioritario",
+            "C) Solo aplicable a civiles",
+            "D) Limitado a conflictos armados internacionales",
+            "E) Una guía ética sin efecto legal"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "Entre los pasos para investigar la tortura no se incluye:",
+        opciones: [
+            "A) Determinar el órgano investigador adecuado",
+            "B) Consentimiento informado y medidas de protección",
+            "C) Abrir la escena sin restricción para todos",
+            "D) Entrevistar a víctimas y testigos",
+            "E) Selección del investigador"
+        ],
+        correcta: [2]
+    },
+    {
+        texto: "Uno de los principios de la investigación de tortura es:",
+        opciones: [
+            "A) Imparcialidad",
+            "B) Exclusividad estatal",
+            "C) Secreto absoluto sin informes",
+            "D) Aplicación discrecional",
+            "E) Evitar pruebas físicas"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Según el texto, las medidas para evitar la tortura incluyen:",
+        opciones: [
+            "A) Detenciones incomunicadas",
+            "B) Penalización de tortura y participación",
+            "C) Uso de fuerza sin control",
+            "D) Expulsión de refugiados",
+            "E) Declaraciones obtenidas por coerción"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Comité de Derechos Humanos está formado por:",
+        opciones: [
+            "A) 18 expertos con intachable moral y experiencia en DDHH",
+            "B) 10 expertos designados por la ONU",
+            "C) 53 Estados miembros",
+            "D) Representantes de tribunales internacionales",
+            "E) Especialistas en conflictos armados"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "La Corte Penal Internacional se encarga de juzgar:",
+        opciones: [
+            "A) Delitos menores en el ámbito civil",
+            "B) Genocidio, crímenes de lesa humanidad y guerra",
+            "C) Violaciones de normas administrativas",
+            "D) Conflictos comerciales internacionales",
+            "E) Delitos de tráfico internacional"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Protocolo II de Ginebra regula:",
+        opciones: [
+            "A) Conflictos que no constituyen contiendas internacionales",
+            "B) Exclusivamente conflictos internacionales",
+            "C) Violaciones de derechos humanos en paz",
+            "D) Leyes internas de los Estados",
+            "E) Tratados diplomáticos"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Una acción que evita la validez de las declaraciones obtenidas por tortura es:",
+        opciones: [
+            "A) Considerarlas como prueba principal",
+            "B) Desestimarlas por haberse obtenido de forma indebida",
+            "C) Validarlas si hay testigos",
+            "D) Tomarlas solo en conflictos internacionales",
+            "E) Usarlas para sanciones administrativas"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "El Comité Europeo para la Prevención de la Tortura inició sus funciones en:",
+        opciones: [
+            "A) 1987",
+            "B) 1998",
+            "C) 1978",
+            "D) 1981",
+            "E) 1953"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El Relator Especial sobre violencia contra la mujer se instauró en:",
+        opciones: [
+            "A) 1994 mediante resolución 199/45",
+            "B) 2004 por la ONU",
+            "C) 1989 por la Comisión Africana",
+            "D) 2010 por el Consejo de Derechos Humanos",
+            "E) 1998 en Nueva York"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "Uno de los objetivos de la investigación de casos de tortura es:",
+        opciones: [
+            "A) Aclarar hechos e identificar responsables",
+            "B) Minimizar responsabilidades estatales",
+            "C) Ocultar evidencias físicas",
+            "D) Limitar la participación de testigos",
+            "E) Evitar declaraciones de víctimas"
+        ],
+        correcta: [0]
+    },
+    {
+        texto: "El Protocolo de Minnesota busca principalmente:",
+        opciones: [
+            "A) Proteger los derechos de testigos",
+            "B) Investigar muertes potencialmente ilícitas",
+            "C) Garantizar seguridad en conflictos bélicos",
+            "D) Establecer sanciones administrativas",
+            "E) Capacitar a organismos internacionales"
+        ],
+        correcta: [1]
+    },
+    {
+        texto: "En la investigación de tortura, la cadena de custodia sirve para:",
+        opciones: [
+            "A) Evitar pérdida o contaminación de pruebas físicas",
+            "B) Controlar la extradición de sospechosos",
+            "C) Restringir información a tribunales",
+            "D) Reemplazar declaraciones de víctimas",
+            "E) Sustituir informes médicos"
+        ],
+        correcta: [0]
+    }
+    ];
+
+    const form = document.getElementById("formQuiz");
+    let preguntasSeleccionadas = [];
+
+    function iniciarCuestionario(){
+      form.innerHTML = "";
+      document.querySelector(".quiz-container").innerHTML = '<form id="formQuiz"></form><button onclick="finalizar()">Finalizar</button>';
+      preguntasSeleccionadas = [...todasPreguntas]
+        .sort(() => 0.5 - Math.random())
+        .slice(0, 50);
+      const formNuevo = document.getElementById("formQuiz");
+      preguntasSeleccionadas.forEach((p, i) => {
+        let div = document.createElement("div");
+        div.className = "pregunta";
+        div.innerHTML = `<strong>${i+1}. ${p.texto}</strong><br>`;
+        p.opciones.forEach((op, j) => {
+          div.innerHTML += `<label><input type="checkbox" name="preg${i}" value="${j}"> ${op}</label><br>`;
+        });
+        formNuevo.appendChild(div);
+      });
+    }
+
+    function finalizar() {
+      let puntaje = 0;
+      let html = "<h3>Resultados:</h3>";
+      preguntasSeleccionadas.forEach((p, i) => {
+        let seleccionadas = [...document.querySelectorAll(`input[name=preg${i}]:checked`)].map(e => parseInt(e.value));
+        let correctas = p.correcta.slice().sort().toString();
+        let usuario = seleccionadas.slice().sort().toString();
+        let esCorrecto = correctas === usuario;
+        if (esCorrecto) puntaje += 2;
+        html += `<p><strong>${i+1}. ${p.texto}</strong><br>
+                 <span class="${esCorrecto?'respuesta-correcta':'respuesta-incorrecta'}">
+                 Tu respuesta: ${formatRespuesta(seleccionadas)} | Correcta: ${formatRespuesta(p.correcta)}</span></p>`;
+      });
+      let nota = puntaje;
+      html += `<h2>Nota final: ${nota}/100</h2>`;
+      html += nota >= 60 ? "<p style='color:green; font-weight:bold;'>¡Aprobado!</p>" : "<p style='color:red; font-weight:bold;'>Reprobado</p>";
+
+      document.querySelector(".quiz-container").innerHTML = html + 
+        `<div class="botones-final">
+            <button onclick="reiniciar()">Intentar otra vez</button>
+            <button onclick="volverInicio()">Volver al inicio</button>
+        </div>`;
+    }
+
+    function formatRespuesta(indices) {
+      if (indices.length === 0) return "(ninguna)";
+      return indices.map(i => String.fromCharCode(65 + i)).join(", ");
+    }
+
+    function reiniciar() {
+      iniciarCuestionario();
+    }
+
+    function volverInicio() {
+      window.location.href = "materias.html"; // 🔹 Cambia esto a tu página de inicio real
+    }
+
+    // 👉 Inicia el cuestionario al cargar la página
+    iniciarCuestionario();
+  </script>
+</body>
+</html>

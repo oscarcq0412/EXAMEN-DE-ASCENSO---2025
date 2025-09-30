@@ -1,0 +1,3204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <link rel="stylesheet" href="correspondencia.css">
+  <title>CORRESPONDENCIA POLICIAL</title>
+  <style>
+    
+  </style>
+</head>
+<body>
+    <div class="titulo">Correspondencia Policial</div>
+      <div class="quiz-container">
+    
+    
+    <form id="formQuiz"></form>
+    
+    <button onclick="finalizar()">Finalizar</button>
+  </div>
+
+  <script>
+    const todasPreguntas = [
+      // BOLO 1---------------------------
+  {
+    texto: "Etimológicamente, la palabra 'correspondencia' proviene del verbo latino 'corresponderé'. ¿Qué significa este verbo originalmente?",
+    opciones: [
+      "A) Contestar de manera aislada",
+      "B) Responder juntos o de manera acorde",
+      "C) Comunicarse por medios digitales",
+      "D) Transmitir mensajes secretos",
+      "E) Registrar documentos oficiales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El prefijo 'com-' en 'corresponderé' denota:",
+    opciones: [
+      "A) Separación o aislamiento",
+      "B) Conexión o unión",
+      "C) Movimiento o desplazamiento",
+      "D) Intensidad o exageración",
+      "E) Negación"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En su uso moderno, el término 'correspondencia' hace referencia principalmente a:",
+    opciones: [
+      "A) Comunicación mediante cartas, mensajes u otros medios",
+      "B) Procedimientos para archivar documentos",
+      "C) Protocolos de seguridad en instituciones",
+      "D) Intercambio verbal entre dos personas",
+      "E) Sistema jerárquico policial"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "Según Flores (2004), la correspondencia puede definirse como:",
+    opciones: [
+      "A) El simple acto de responder a una carta",
+      "B) Un medio exclusivo de comunicación entre empresas privadas",
+      "C) El intercambio de cartas o mensajería entre personas e instituciones",
+      "D) La custodia de documentos confidenciales",
+      "E) Una herramienta para codificar mensajes"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Una de las acepciones más comunes de la correspondencia es:",
+    opciones: [
+      "A) Acción y efecto de archivar documentos",
+      "B) Vínculo de concordancia entre dos cosas",
+      "C) Intercambio de llamadas telefónicas",
+      "D) Registro de actas y oficios",
+      "E) Comunicación oral en instituciones"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia policial se define como:",
+    opciones: [
+      "A) Un conjunto de cartas personales entre oficiales",
+      "B) Documentos elaborados de acuerdo a normas jerárquicas para comunicación oficial",
+      "C) Mensajes informales entre policías y ciudadanos",
+      "D) Manuales internos de procedimientos",
+      "E) Red de mensajería privada"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Una de las razones por las que la correspondencia es fundamental en una institución policial es:",
+    opciones: [
+      "A) Evitar la digitalización de documentos",
+      "B) Facilitar la transmisión de información y establecer jerarquías",
+      "C) Permitir comunicaciones anónimas",
+      "D) Sustituir informes operativos",
+      "E) Evitar la intervención del Comandante"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Cuál de las siguientes actividades NO se menciona como uso de la correspondencia en instituciones policiales?",
+    opciones: [
+      "A) Redacción de memorándums",
+      "B) Elaboración de inventarios",
+      "C) Difusión de mensajes verbales informales",
+      "D) Redacción de esquelas e invitaciones",
+      "E) Elaboración de documentos legales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En el trabajo de oficina policial, los documentos redactados deben ser:",
+    opciones: [
+      "A) Revisados por el Comandante o Jefe de Repartición",
+      "B) Publicados en prensa para validación",
+      "C) Enviados únicamente a superiores internacionales",
+      "D) Firmados por todos los miembros de la unidad",
+      "E) Clasificados como reservados sin excepción"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "La correspondencia oficial, según su naturaleza general, se caracteriza por:",
+    opciones: [
+      "A) Ser privada y reservada",
+      "B) Ser elaborada para instituciones con aspectos generales de servicio y protocolo",
+      "C) Ser conocida únicamente por la prensa",
+      "D) Ser exclusiva para comunicaciones personales",
+      "E) Incluir solo mensajes digitales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia abierta o pública es:",
+    opciones: [
+      "A) Confidencial y reservada",
+      "B) Un documento conocido por la opinión pública",
+      "C) Exclusiva para comunicaciones internas",
+      "D) Inaccesible a medios de comunicación",
+      "E) Un formato utilizado solo en redes sociales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia cerrada o clasificada tiene como característica principal:",
+    opciones: [
+      "A) Estar disponible en sitios web oficiales",
+      "B) Ser de conocimiento exclusivo de personas o entidades específicas",
+      "C) Ser redactada por la prensa",
+      "D) Ser enviada únicamente a familiares",
+      "E) Ser utilizada para fines publicitarios"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Un ejemplo de correspondencia particular o privada es:",
+    opciones: [
+      "A) Un memorándum interno",
+      "B) Una carta dirigida a un familiar",
+      "C) Un oficio diplomático",
+      "D) Un comunicado público",
+      "E) Un correo institucional"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia institucional se refiere a:",
+    opciones: [
+      "A) Documentos personales enviados entre amigos",
+      "B) Documentos elaborados por una institución en actividades específicas",
+      "C) Comunicaciones reservadas del Ministerio de Defensa",
+      "D) Mensajes de redes sociales",
+      "E) Correspondencia entre familiares"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia digital se caracteriza por:",
+    opciones: [
+      "A) Emitirse y recibirse de manera instantánea",
+      "B) Ser más lenta que la tradicional",
+      "C) Carecer de medidas de seguridad",
+      "D) No requerir conexión a internet",
+      "E) Usarse solo para mensajes informales"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "La accesibilidad de la correspondencia digital es:",
+    opciones: [
+      "A) Limitada a horarios laborales",
+      "B) Inmediata 24/7 si hay conexión a internet",
+      "C) Únicamente en computadoras de escritorio",
+      "D) Posible solo en oficinas policiales",
+      "E) Exclusiva para correos personales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El reglamento del uso de correos electrónicos institucionales de la Policía Boliviana regula:",
+    opciones: [
+      "A) Únicamente el contenido de los mensajes",
+      "B) El uso correcto y explotación de los servicios por servidores policiales",
+      "C) La creación de redes sociales internas",
+      "D) El acceso público a los correos institucionales",
+      "E) La divulgación en prensa de los mensajes oficiales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué dominio utiliza la Policía Boliviana para correos institucionales?",
+    opciones: [
+      "A) @policia.org",
+      "B) @gobierno.bo",
+      "C) @policia.bo",
+      "D) @correo.bo",
+      "E) @institucional.bo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las cuentas básicas o genéricas del correo institucional se caracterizan por:",
+    opciones: [
+      "A) Ser personales e intransferibles",
+      "B) Tener naturaleza impersonal y responder a cargos o funciones",
+      "C) Usar únicamente nombres completos de los usuarios",
+      "D) Ser exclusivas para familiares de policías",
+      "E) No incluir puntos ni guiones bajos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En las cuentas individuales del correo institucional, el orden de nomenclatura es:",
+    opciones: [
+      "A) Nombre, apellidos, cargo",
+      "B) Apellidos y nombres del titular",
+      "C) Cargo, nombre, apellidos",
+      "D) Solo nombre y apellido paterno",
+      "E) Iniciales del nombre y apellido"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Uno de los pasos del procedimiento para asignar cuentas básicas o genéricas es:",
+    opciones: [
+      "A) Imprimir el formulario y presentarlo para aprobación del superior",
+      "B) Publicar la solicitud en redes sociales",
+      "C) Enviarlo directamente al Comandante sin firma",
+      "D) Saltar la revisión del Jefe de Departamento DNTT",
+      "E) Asignar la cuenta sin registro de respaldo"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "En las cuentas individuales, el solicitante debe:",
+    opciones: [
+      "A) Cambiar la contraseña antes de la aprobación",
+      "B) Generar oficio de solicitud adjuntando el formulario",
+      "C) Publicar su dirección de correo en medios",
+      "D) Evitar el visto bueno del Comandante",
+      "E) Asignar la cuenta directamente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Cuando hay cambio de destino o función del personal policial, la cuenta genérica debe:",
+    opciones: [
+      "A) Eliminarse inmediatamente sin registro",
+      "B) Relevarse con el entrante siguiendo un procedimiento básico",
+      "C) Mantener la misma contraseña y usuario",
+      "D) Transferirse sin documentación",
+      "E) Publicarse en un comunicado oficial"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Una de las primeras acciones del servidor público entrante al recibir la cuenta genérica es:",
+    opciones: [
+      "A) Cambiar la contraseña",
+      "B) Publicar su nuevo correo en redes sociales",
+      "C) Mantener la contraseña anterior",
+      "D) Compartir el acceso con compañeros",
+      "E) Eliminar los mensajes previos"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "El formulario de relevo de la cuenta genérica debe:",
+    opciones: [
+      "A) Guardarse únicamente en formato físico",
+      "B) Remitirse escaneado al Correo Institucional del administrador DNTT",
+      "C) Ser destruido después del relevo",
+      "D) Publicarse en el portal web de la Policía",
+      "E) No requiere firma del superior inmediato"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Los usuarios de correos institucionales son responsables de:",
+    opciones: [
+      "A) Publicar sus contraseñas para fines de seguridad",
+      "B) Informar incidentes o sospechas de uso incorrecto",
+      "C) Ceder sus credenciales a superiores",
+      "D) Usar contraseñas fáciles de recordar",
+      "E) Ignorar las anomalías del servicio"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según el reglamento, al iniciar sesión por primera vez el usuario debe:",
+    opciones: [
+      "A) Solicitar un nuevo correo",
+      "B) Cambiar la contraseña para mantener la seguridad",
+      "C) Compartir su contraseña con su inmediato superior",
+      "D) Desactivar el servicio de correo",
+      "E) Publicar su correo en redes sociales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Una contraseña robusta debe contener al menos:",
+    opciones: [
+      "A) Nombres o fechas de nacimiento",
+      "B) Un solo tipo de carácter",
+      "C) Diversidad de caracteres: números, símbolos, mayúsculas y minúsculas",
+      "D) La placa del servidor policial",
+      "E) Solo letras minúsculas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los usuarios NO deben:",
+    opciones: [
+      "A) Cambiar la contraseña en caso de relevo",
+      "B) Conservar de manera confidencial usuario y contraseña",
+      "C) Facilitar nombres de usuarios o contraseñas a terceros",
+      "D) Informar anomalías del servicio",
+      "E) Denunciar presiones para entregar contraseñas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En caso de ser presionado para entregar información confidencial, el usuario debe:",
+    opciones: [
+      "A) Compartir su contraseña para evitar problemas",
+      "B) Ignorar la situación",
+      "C) Denunciarlo inmediatamente",
+      "D) Cambiar de cuenta sin aviso",
+      "E) Publicar el incidente en redes sociales"
+    ],
+    correcta: [2]
+  },
+
+  {
+    texto: "¿Qué es la mensajería instantánea según el texto?",
+    opciones: [
+      "A) Uso de correos electrónicos institucionales",
+      "B) Uso de plataformas digitales para comunicación rápida y segura",
+      "C) Uso exclusivo de fax",
+      "D) Uso de llamadas telefónicas tradicionales",
+      "E) Uso de redes sociales públicas"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué aplicaciones son consideradas medios auxiliares en la Policía Boliviana?",
+    opciones: [
+      "A) WhatsApp y Telegram",
+      "B) Facebook y Twitter",
+      "C) ProtonMail y Tutanota",
+      "D) Google Drive y Dropbox",
+      "E) Fax y Telegrama"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "¿Qué característica tiene WhatsApp que garantiza la privacidad?",
+    opciones: [
+      "A) Mensajes autodestructivos",
+      "B) Cifrado de extremo a extremo",
+      "C) Mensajes temporales obligatorios",
+      "D) Sincronización con Telegram",
+      "E) Uso exclusivo de datos móviles"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué permite hacer el administrador de un grupo en WhatsApp?",
+    opciones: [
+      "A) Enviar mensajes solo a administradores",
+      "B) Designar nuevos administradores y modificar la información del grupo",
+      "C) Borrar mensajes de todos los grupos automáticamente",
+      "D) Transferir grupos entre plataformas",
+      "E) Convertir grupos en canales públicos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué es el almacenamiento en la nube según el texto?",
+    opciones: [
+      "A) Guardar archivos solo en discos duros externos",
+      "B) Servicio para guardar, acceder y compartir archivos desde cualquier dispositivo con internet",
+      "C) Guardar información en dispositivos USB",
+      "D) Uso de redes privadas locales",
+      "E) Transferencia física de datos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Ejemplo de herramienta colaborativa en la nube mencionada:",
+    opciones: [
+      "A) Microsoft Word instalado localmente",
+      "B) Google Docs",
+      "C) Windows Media Player",
+      "D) Telegram Desktop",
+      "E) WhatsApp Web"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia encriptada transforma los datos originales en:",
+    opciones: [
+      "A) Texto en mayúsculas",
+      "B) Formato ilegible para no autorizados",
+      "C) Código Morse",
+      "D) Documentos PDF",
+      "E) Formato comprimido"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué algoritmos de encriptación se mencionan?",
+    opciones: [
+      "A) MD5 y SHA",
+      "B) AES y RSA",
+      "C) DES y FTP",
+      "D) SQL y HTML",
+      "E) WEP y WPA"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué servicio ofrece correos electrónicos encriptados según el texto?",
+    opciones: [
+      "A) WhatsApp",
+      "B) ProtonMail",
+      "C) Telegram",
+      "D) Google Drive",
+      "E) Signal"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué tipo de comunicación es la correspondencia audiovisual policial?",
+    opciones: [
+      "A) Solo mensajes de texto",
+      "B) Uso de medios audiovisuales como videos y grabaciones",
+      "C) Solo uso de correos electrónicos",
+      "D) Únicamente fotografías impresas",
+      "E) Fax en color"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Una característica de la correspondencia audiovisual es:",
+    opciones: [
+      "A) Solo se comparte en papel",
+      "B) Multisensorialidad (visual y auditiva)",
+      "C) Exclusiva para audio",
+      "D) Solo accesible desde correos oficiales",
+      "E) Mensajes automáticos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué ventaja tiene la correspondencia audiovisual sobre el texto escrito?",
+    opciones: [
+      "A) Es más lenta",
+      "B) Evoca emociones y facilita comprensión",
+      "C) Se guarda únicamente en papel",
+      "D) No permite interacción",
+      "E) Es obligatoria en todos los casos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia interconectada implica:",
+    opciones: [
+      "A) Uso exclusivo de fax",
+      "B) Intercambio de información escrita por medios digitales",
+      "C) Comunicaciones solo verbales",
+      "D) Intercambio de mensajes en papel",
+      "E) Uso obligatorio de WhatsApp"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué regula el reglamento de correos electrónicos de la Policía Boliviana?",
+    opciones: [
+      "A) La velocidad de internet",
+      "B) La seguridad e integridad en el intercambio de información oficial",
+      "C) El uso de redes sociales personales",
+      "D) La cantidad de mensajes enviados por día",
+      "E) El acceso a Google Drive"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué se necesita para enviar correspondencia por fax?",
+    opciones: [
+      "A) Un computador y WhatsApp",
+      "B) Una línea telefónica y aparato receptor transmisor",
+      "C) Una cuenta de correo electrónico",
+      "D) Una nube privada",
+      "E) Un administrador de red"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia policial por su origen puede ser emitida por:",
+    opciones: [
+      "A) Redes sociales",
+      "B) Comando General, Direcciones Nacionales, Comandos Departamentales",
+      "C) Empresas privadas",
+      "D) Ciudadanos comunes",
+      "E) Medios de comunicación"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Los documentos del Comando General incluyen:",
+    opciones: [
+      "A) Tweets y publicaciones",
+      "B) Oficios, memorándums y esquelas",
+      "C) Solo mensajes de voz",
+      "D) Archivos multimedia",
+      "E) Correspondencia pública"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué documentos puede emitir el Estado Mayor General?",
+    opciones: [
+      "A) Cartas personales",
+      "B) Oficios, Informes, Órdenes de Operaciones",
+      "C) Mensajes en redes sociales",
+      "D) Fotografías",
+      "E) Fax anónimos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué tipo de documentos emiten los Comandos Departamentales?",
+    opciones: [
+      "A) Solo comunicados en prensa",
+      "B) Oficios, memorándum, órdenes de operaciones",
+      "C) Publicaciones en Facebook",
+      "D) Mensajes de texto personales",
+      "E) Correos privados"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué carácter tienen los documentos 'Ultra Secreta'?",
+    opciones: [
+      "A) Carácter político o diplomático relacionado con defensa nacional",
+      "B) Carácter público",
+      "C) Carácter informal",
+      "D) Carácter comercial",
+      "E) Carácter social"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "Los documentos 'Secreta' comprenden asuntos de:",
+    opciones: [
+      "A) Estabilidad interna del país y antecedentes penales",
+      "B) Recomendaciones públicas",
+      "C) Comunicados a la ciudadanía",
+      "D) Manuales de usuario",
+      "E) Documentos comerciales"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "La correspondencia 'Reservado o confidencial' es entre:",
+    opciones: [
+      "A) Medios de comunicación",
+      "B) Funcionarios de igual jerarquía o superior-inferior con carácter consultivo",
+      "C) Empresas privadas",
+      "D) Público en general",
+      "E) Redes sociales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La correspondencia 'Pública' es aquella:",
+    opciones: [
+      "A) Conocida solo por jefes",
+      "B) Que debe ser conocida por la ciudadanía a través de medios de comunicación",
+      "C) Se mantiene en secreto",
+      "D) Es confidencial",
+      "E) Se envía únicamente a comandantes"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué implica la gestión de la correspondencia?",
+    opciones: [
+      "A) Solo archivar documentos",
+      "B) Administración, recepción, registro, distribución y archivo de documentos",
+      "C) Envío de mensajes por WhatsApp",
+      "D) Guardar archivos en USB",
+      "E) Borrar documentos antiguos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Qué es el 'acuse de recibo'?",
+    opciones: [
+      "A) Documento que confirma la recepción de la correspondencia",
+      "B) Un documento secreto",
+      "C) Una orden judicial",
+      "D) Un archivo multimedia",
+      "E) Un fax automático"
+    ],
+    correcta: [0]
+  },
+
+  //----------------- BOLO 2 -----------------------
+{
+  texto: "¿Qué es la documentación policial según el texto?",
+  opciones: [
+    "A) Conjunto de archivos personales",
+    "B) Conjunto de registros, informes y evidencias escritos",
+    "C) Conjunto de normas de tránsito",
+    "D) Conjunto de leyes administrativas",
+    "E) Conjunto de bases de datos privadas"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué garantiza la correcta elaboración de documentos policiales?",
+  opciones: [
+    "A) La transparencia institucional y efectividad del sistema de justicia",
+    "B) La reducción de costos administrativos",
+    "C) La rápida eliminación de archivos",
+    "D) El acceso libre a toda la información",
+    "E) La publicidad de todos los documentos"
+  ],
+  correcta: [0]
+},
+{
+  texto: "¿Qué cita Carrión y Fernández (2018) sobre la documentación policial?",
+  opciones: [
+    "A) Es un trámite administrativo",
+    "B) Es soporte escrito y gráfico de las actuaciones de los cuerpos de seguridad",
+    "C) Es una base de datos digital",
+    "D) Es un protocolo de seguridad",
+    "E) Es un manual interno"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué elemento identifica a la institución emisora del documento policial?",
+  opciones: [
+    "A) La firma",
+    "B) El membrete",
+    "C) La fecha",
+    "D) El título",
+    "E) El destinatario"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué dato no forma parte del membrete?",
+  opciones: [
+    "A) Nombre de la institución",
+    "B) Escudo oficial",
+    "C) Dirección de la institución",
+    "D) Firma del remitente",
+    "E) Unidad emisora"
+  ],
+  correcta: [3]
+},
+{
+  texto: "¿Qué otorga el membrete al documento policial?",
+  opciones: [
+    "A) Validez, autenticidad y carácter oficial",
+    "B) Rapidez de envío",
+    "C) Confidencialidad",
+    "D) Resumen del contenido",
+    "E) Firma digital"
+  ],
+  correcta: [0]
+},
+{
+  texto: "¿Qué función cumple el título en los documentos policiales?",
+  opciones: [
+    "A) Indicar fecha y hora",
+    "B) Identificar de manera clara y concisa el contenido y propósito",
+    "C) Firmar electrónicamente",
+    "D) Validar la autenticidad",
+    "E) Asignar número de registro"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué permiten diferenciar los títulos?",
+  opciones: [
+    "A) La unidad emisora",
+    "B) El tipo de documento, la naturaleza del hecho y el grado de formalidad",
+    "C) El tipo de firma",
+    "D) El tipo de destinatario",
+    "E) El lugar de archivo"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué elemento registra la vigencia del documento?",
+  opciones: [
+    "A) Destinatario",
+    "B) Fecha",
+    "C) Remitente",
+    "D) Membrete",
+    "E) Título"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué es el número de registro o CITE en documentos policiales?",
+  opciones: [
+    "A) Un resumen del informe",
+    "B) Un código único y secuencial asignado a cada documento oficial",
+    "C) Un sello de seguridad",
+    "D) Una firma digital",
+    "E) Un número de teléfono"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué importancia tiene el número de registro?",
+  opciones: [
+    "A) Permite localizar, autenticar y controlar el documento",
+    "B) Facilita la eliminación de archivos",
+    "C) Sustituye la firma del remitente",
+    "D) Define la prioridad del caso",
+    "E) Determina la confidencialidad"
+  ],
+  correcta: [0]
+},
+{
+  texto: "¿Qué debe especificar correctamente el destinatario?",
+  opciones: [
+    "A) Solo el nombre",
+    "B) Nombre, grado, cargo y unidad a la que pertenece",
+    "C) Solo el cargo",
+    "D) Solo la unidad",
+    "E) Solo la profesión"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué es el cuerpo o contenido de un documento policial?",
+  opciones: [
+    "A) La parte final del documento",
+    "B) El segmento central donde se expone de manera detallada toda la información",
+    "C) El membrete del documento",
+    "D) La firma del remitente",
+    "E) La referencia bibliográfica"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Cuál es la función principal del cuerpo del documento policial?",
+  opciones: [
+    "A) Garantizar la privacidad del documento",
+    "B) Comunicar con precisión los hechos y acciones adoptadas",
+    "C) Verificar la firma",
+    "D) Autorizar el envío",
+    "E) Clasificar la evidencia"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué representa el mensaje dentro del cuerpo del documento?",
+  opciones: [
+    "A) Un saludo protocolar",
+    "B) La esencia informativa del documento",
+    "C) El membrete",
+    "D) El título del documento",
+    "E) La fecha de emisión"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué componente no pertenece al cuerpo del documento?",
+  opciones: [
+    "A) Contextualización de hechos",
+    "B) Evidencias colectadas",
+    "C) Evaluación operativa",
+    "D) Firma del remitente",
+    "E) Datos de personas involucradas"
+  ],
+  correcta: [3]
+},
+{
+  texto: "¿Qué es la despedida en un documento policial?",
+  opciones: [
+    "A) Una rúbrica sin contenido",
+    "B) Un saludo protocolar y sobrio previo a la firma",
+    "C) Un título adicional",
+    "D) Una nota marginal",
+    "E) Un número de registro"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Quién es el remitente en un documento policial?",
+  opciones: [
+    "A) La persona que recibe el documento",
+    "B) La persona o entidad que emite, firma o envía oficialmente el documento",
+    "C) La unidad que archiva",
+    "D) El juez que revisa",
+    "E) El secretario que registra"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué garantiza el remitente?",
+  opciones: [
+    "A) La validez legal y formalidad del documento",
+    "B) La rapidez del envío",
+    "C) La confidencialidad",
+    "D) La clasificación por colores",
+    "E) La eliminación segura"
+  ],
+  correcta: [0]
+},
+{
+  texto: "¿Cómo deben redactarse los documentos policiales según Mendoza Quispe (2020)?",
+  opciones: [
+    "A) De manera subjetiva y breve",
+    "B) De manera objetiva, cronológica y clara",
+    "C) Con lenguaje coloquial",
+    "D) Con opiniones personales",
+    "E) Sin orden específico"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué especificación debe llevar en la primera línea un documento policial?",
+  opciones: [
+    "A) Nombre de la Policía Boliviana",
+    "B) Nombre del destinatario",
+    "C) Firma del remitente",
+    "D) Fecha de emisión",
+    "E) Número de registro"
+  ],
+  correcta: [0]
+},
+{
+  texto: "¿Qué logotipo deben llevar los documentos de Direcciones Nacionales y Comandos Departamentales?",
+  opciones: [
+    "A) Escudo Nacional",
+    "B) Carabinas cruzadas",
+    "C) Logotipo o escudo de la Policía",
+    "D) Bandera boliviana",
+    "E) Ninguno"
+  ],
+  correcta: [2]
+},
+{
+  texto: "¿Qué son los sobres en la documentación policial?",
+  opciones: [
+    "A) Medios físicos para resguardar y remitir documentos o evidencias",
+    "B) Un tipo de sello",
+    "C) Un tipo de membrete",
+    "D) Un archivo digital",
+    "E) Una firma especial"
+  ],
+  correcta: [0]
+},
+{
+  texto: "¿Qué finalidad tienen las leyendas “Confidencial” o “Reservado” en los sobres?",
+  opciones: [
+    "A) Indicar que puede abrirlo cualquiera",
+    "B) Indicar que solo personal autorizado puede abrirlos",
+    "C) Indicar que no contiene documentos",
+    "D) Indicar fecha de elaboración",
+    "E) Indicar tamaño del sobre"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué tipo de sobre se usa para documentos oficiales tamaño oficio?",
+  opciones: [
+    "A) Sobre acolchado",
+    "B) Sobre lacrado",
+    "C) Sobre de papel manila",
+    "D) Sobre digital",
+    "E) Sobre transparente"
+  ],
+  correcta: [2]
+},
+{
+  texto: "¿Qué tipo de sobre protege objetos frágiles durante su transporte?",
+  opciones: [
+    "A) Sobre digital",
+    "B) Sobre acolchado con burbuja",
+    "C) Sobre manila",
+    "D) Sobre lacrado",
+    "E) Sobre abierto"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué tipo de sobre asegura la confidencialidad mediante cera y sello distintivo?",
+  opciones: [
+    "A) Sobre manila",
+    "B) Sobre acolchado",
+    "C) Sobre lacrado",
+    "D) Sobre simple",
+    "E) Sobre burbuja"
+  ],
+  correcta: [2]
+},
+{
+  texto: "¿Qué representa un sello institucional en la documentación policial?",
+  opciones: [
+    "A) Un adorno opcional",
+    "B) Un instrumento de validación, autenticidad y formalidad",
+    "C) Un número de registro",
+    "D) Una firma digital",
+    "E) Un código QR"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué tipo de abreviaturas son Pol. Bol. o Cmdo. Gral.?",
+  opciones: [
+    "A) Comerciales",
+    "B) Policiales",
+    "C) Científicas",
+    "D) Judiciales",
+    "E) Técnicas"
+  ],
+  correcta: [1]
+},
+{
+  texto: "¿Qué indica la sigla de elaboración RCHH/ntf. cc.arch?",
+  opciones: [
+    "A) Nombre del destinatario",
+    "B) Abreviatura del que firma y redacta el documento",
+    "C) Tipo de sobre",
+    "D) Fecha de envío",
+    "E) Tipo de sello"
+  ],
+  correcta: [1]
+},
+//--------------- BOLO 3 ---------------------------------
+  {
+    texto: "Según Gualda (2018), la documentación policial es esencial en los sistemas de justicia porque:",
+    opciones: [
+      "A) Facilita la comunicación entre rangos",
+      "B) Reduce los costos administrativos",
+      "C) Garantiza transparencia, legalidad y coherencia de actuaciones",
+      "D) Permite archivo digital de documentos",
+      "E) Simplifica los procesos judiciales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El conducto regular en la documentación policial tiene como propósito principal:",
+    opciones: [
+      "A) Acelerar la toma de decisiones administrativas",
+      "B) Asegurar la transmisión adecuada de información dentro de la estructura organizativa",
+      "C) Evitar conflictos entre departamentos",
+      "D) Centralizar toda la información en un solo organismo",
+      "E) Reducir el número de documentos generados"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Cada Organismo y Unidad Operativa de la Policía Boliviana maneja documentación específica porque:",
+    opciones: [
+      "A) Utilizan diferentes sistemas informáticos",
+      "B) Realizan labores únicas y diferenciadas según su función",
+      "C) Tienen presupuestos independientes",
+      "D) Dependen de distintas autoridades judiciales",
+      "E) Emplean personal de diferentes especialidades"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El oficio policial se caracteriza principalmente por:",
+    opciones: [
+      "A) Ser un documento interno exclusivo",
+      "B) Utilizar lenguaje informal y directo",
+      "C) Tener carácter administrativo y protocolario para comunicaciones formales",
+      "D) Carecer de valor probatorio legal",
+      "E) Ser redactado únicamente por personal subalterno"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los oficios también son conocidos como:",
+    opciones: [
+      "A) Memorándums institucionales",
+      "B) Cartas protocolares",
+      "C) Documentos ejecutivos",
+      "D) Notas administrativas",
+      "E) Circulares oficiales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "¿Cuál de las siguientes NO es una situación apropiada para redactar un oficio?",
+    opciones: [
+      "A) Remisión de diligencias de Policía Judicial",
+      "B) Presentación de solicitudes formales",
+      "C) Imposición de sanciones disciplinarias menores al personal subalterno",
+      "D) Correspondencia con embajadas y consulados",
+      "E) Acuse de recibo de documentos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Gualda (2018), el oficio policial se distingue por:",
+    opciones: [
+      "A) Su brevedad y simplicidad extrema",
+      "B) La ausencia de formalidades protocolares",
+      "C) Su tono formal y enfoque protocolario",
+      "D) El uso de terminología exclusivamente técnica",
+      "E) Su carácter confidencial obligatorio"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El valor oficial del oficio implica que:",
+    opciones: [
+      "A) Solo puede ser leído por autoridades superiores",
+      "B) Debe archivarse por un mínimo de cinco años",
+      "C) Puede servir como documento probatorio en procedimientos administrativos o legales",
+      "D) Requiere notarización externa",
+      "E) No puede ser reproducido ni copiado"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En el formato del oficio, la sección de 'Referencia' debe contener:",
+    opciones: [
+      "A) El nombre completo del destinatario",
+      "B) Una indicación breve y precisa del motivo del oficio",
+      "C) La fecha de emisión del documento",
+      "D) El sello oficial del organismo",
+      "E) Las iniciales del elaborador"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Las dimensiones estándar del papel para un oficio policial son:",
+    opciones: [
+      "A) 21 x 22 cm",
+      "B) 21 x 29.7 cm",
+      "C) 21.7 x 33 cm",
+      "D) 20 x 30 cm",
+      "E) 22 x 34 cm"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El gramaje recomendado para el papel del oficio es:",
+    opciones: [
+      "A) 50 a 60 gramos",
+      "B) 60 a 72 gramos",
+      "C) 75 a 80 gramos",
+      "D) 80 a 90 gramos",
+      "E) 90 a 100 gramos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En el modelo de oficio 'Cerrado', las características son:",
+    opciones: [
+      "A) Todos los párrafos tienen sangría de 10 espacios",
+      "B) Todos los comienzos de párrafo se alinean con el margen izquierdo del membrete",
+      "C) La fecha se ubica centrada en la hoja",
+      "D) Requiere márgenes de 5 cm en ambos lados",
+      "E) Las iniciales se colocan en el encabezado"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En el modelo 'Compacto' de oficio, la dirección titular y los párrafos se alinean a:",
+    opciones: [
+      "A) Dos centímetros del margen izquierdo",
+      "B) Tres centímetros del margen izquierdo",
+      "C) Cuatro centímetros del margen izquierdo",
+      "D) Cinco centímetros del margen izquierdo",
+      "E) Directamente con el margen izquierdo"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El modelo 'Semi compacto' se caracteriza porque:",
+    opciones: [
+      "A) Todas las partes están centradas",
+      "B) Cada inicio de punto y aparte presenta sangría de 5 a 10 espacios",
+      "C) No requiere fecha ni registro",
+      "D) Utiliza interlineado doble obligatoriamente",
+      "E) La firma se coloca en el margen derecho"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El modelo 'Protocolar' de oficio se utiliza en:",
+    opciones: [
+      "A) Todas las comunicaciones internas rutinarias",
+      "B) Documentos que requieren máxima confidencialidad",
+      "C) Comunicaciones interinstitucionales diplomáticas o eventos especiales",
+      "D) Sanciones disciplinarias graves",
+      "E) Informes técnicos especializados"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los oficios corrientes se redactan con:",
+    opciones: [
+      "A) Espacio sencillo, dejando dos espacios entre párrafos",
+      "B) Doble espacio entre todas las líneas",
+      "C) Triple espacio entre párrafos",
+      "D) Espacio y medio continuo",
+      "E) Sin espacios entre párrafos"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "Los documentos legales y oficiales como instancias y testamentos se redactan a:",
+    opciones: [
+      "A) Espacio sencillo con dos espacios entre párrafos",
+      "B) Doble espacio, con tres espacios entre párrafos con títulos laterales",
+      "C) Triple espacio continuo",
+      "D) Espacio y medio uniforme",
+      "E) Renglón seguido sin espacios"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Cada párrafo en un oficio debe iniciar con una sangría de:",
+    opciones: [
+      "A) Cinco espacios",
+      "B) Ocho espacios",
+      "C) Diez espacios",
+      "D) Quince espacios",
+      "E) Sin sangría"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Cuando un oficio no cabe en una sola página, se debe:",
+    opciones: [
+      "A) Reducir el tamaño de letra para ajustar el contenido",
+      "B) Eliminar información menos relevante",
+      "C) Incluir la palabra 'Sigue.../' al pie derecho de la página",
+      "D) Comenzar un nuevo oficio con numeración diferente",
+      "E) Utilizar papel tamaño legal obligatoriamente"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El saludo formal apropiado para un Comandante General es:",
+    opciones: [
+      "A) Estimado Comandante General:",
+      "B) Señor Comandante General:",
+      "C) Sr. Cmdte. General:",
+      "D) Distinguido General:",
+      "E) Apreciado Comandante:"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La despedida formal para escalas jerárquicas superiores debe expresar:",
+    opciones: [
+      "A) Consideraciones distinguidas",
+      "B) Saludos cordiales",
+      "C) Atenciones más distinguidas",
+      "D) Respetos institucionales",
+      "E) Consideraciones protocolares"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La despedida para escalas jerárquicas inferiores debe usar:",
+    opciones: [
+      "A) Atenciones distinguidas",
+      "B) Consideraciones más distinguidas",
+      "C) Saludos protocolares",
+      "D) Respetos cordiales",
+      "E) Atenciones cordiales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En relaciones protocolares y diplomáticas, un saludo apropiado sería:",
+    opciones: [
+      "A) Señor Comandante:",
+      "B) Estimado Oficial:",
+      "C) Distinguido señor:",
+      "D) Apreciado Subalterno:",
+      "E) Honorable Autoridad:"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En la redacción de oficios, los márgenes recomendados son:",
+    opciones: [
+      "A) 2 cm izquierdo y 2 cm derecho",
+      "B) 4 cm izquierdo y 3 cm derecho",
+      "C) 3 ½ a 4 cm izquierdo y 2 ½ a 3 cm derecho",
+      "D) 5 cm izquierdo y 2 cm derecho",
+      "E) Márgenes iguales en todos los lados"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En la redacción de oficios se debe evitar:",
+    opciones: [
+      "A) El uso de términos técnicos especializados",
+      "B) Las referencias a documentos anteriores",
+      "C) Frases rebuscadas o expresiones vulgares",
+      "D) La mención de fechas específicas",
+      "E) Los saludos protocolares formales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El CITE en un oficio de oficinas centralizadas se escribe como:",
+    opciones: [
+      "A) CITE No. 019-2025",
+      "B) Oficio No. 019/2025",
+      "C) OF-019-2025",
+      "D) Documento 019/25",
+      "E) REG-019/2025"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En oficinas dependientes de Comandos Departamentales, el membrete debe indicar en la última línea:",
+    opciones: [
+      "A) El nombre del Comandante",
+      "B) El año de emisión del documento",
+      "C) El departamento como jurisdicción territorial",
+      "D) El número de personal adscrito",
+      "E) El presupuesto asignado"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Rodríguez (2019), un memorándum es un instrumento que:",
+    opciones: [
+      "A) Transmite mensajes concisos dentro de una organización",
+      "B) Sustituye completamente al oficio en comunicaciones internas",
+      "C) Solo se utiliza para sanciones disciplinarias",
+      "D) Requiere aprobación de tres niveles jerárquicos",
+      "E) Carece de validez legal administrativa"
+    ],
+    correcta: [0]
+  },
+  {
+    texto: "Según García & López (2020), el memorándum se distingue por:",
+    opciones: [
+      "A) Su extensión mayor a tres páginas",
+      "B) La ausencia de estructura formal",
+      "C) Su estructura estandarizada y tono profesional",
+      "D) El uso exclusivo en comunicaciones externas",
+      "E) La firma múltiple de varios superiores"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El memorándum se ha extendido a las Direcciones Nacionales porque:",
+    opciones: [
+      "A) Es más económico que otros documentos",
+      "B) No requiere sello oficial",
+      "C) Constituye un medio oficial para impartir disposiciones de la superioridad",
+      "D) Puede ser enviado por correo electrónico",
+      "E) Sustituye las reuniones presenciales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La redacción del memorándum debe ser:",
+    opciones: [
+      "A) Extensa y detallada",
+      "B) Breve, sobria y cortés",
+      "C) Técnica y compleja",
+      "D) Informal y directa",
+      "E) Narrativa y descriptiva"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El Manual de Comunicación Policial (2022) establece que el formato riguroso del memorándum garantiza:",
+    opciones: [
+      "A) Rapidez en la comunicación interna",
+      "B) La validez legal y eficacia en la cadena de mando",
+      "C) Reducción de costos administrativos",
+      "D) Facilidad de archivo digital",
+      "E) Comprensión por parte del público externo"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según Gómez (2021), el lenguaje del memorándum debe evitar:",
+    opciones: [
+      "A) Términos técnicos especializados",
+      "B) Referencias a normativas legales",
+      "C) Ambigüedades o giros coloquiales",
+      "D) Menciones a hechos específicos",
+      "E) Saludos formales protocolares"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El Protocolo de Comunicación de la PNC (2020) establece que un memorándum policial:",
+    opciones: [
+      "A) Debe extenderse mínimo a tres páginas",
+      "B) No excede una página y se limita a lo esencial",
+      "C) Requiere anexos obligatorios",
+      "D) Debe incluir fotografías documentales",
+      "E) Necesita aprobación de múltiples instancias"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según la Ley Orgánica Policial Artículo 12 (2019), todo memorándum debe:",
+    opciones: [
+      "A) Ser redactado en papel membretado especial",
+      "B) Incluir fotografías de los involucrados",
+      "C) Archivarse con número consecutivo y copias a unidades involucradas",
+      "D) Enviarse únicamente en formato digital",
+      "E) Ser aprobado por el Comando General"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El memorándum consta de tres partes principales:",
+    opciones: [
+      "A) Título, contenido y anexos",
+      "B) Encabezamiento, cuerpo y despedida con firma",
+      "C) Introducción, desarrollo y conclusión",
+      "D) Membrete, mensaje y sello",
+      "E) Fecha, destinatario y asunto"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Las dimensiones estándar del papel para un memorándum son:",
+    opciones: [
+      "A) 21 x 29.7 cm",
+      "B) 21 x 22 cm",
+      "C) 21.7 x 33 cm",
+      "D) 20 x 25 cm",
+      "E) 22 x 28 cm"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El gramaje apropiado del papel para memorándum es:",
+    opciones: [
+      "A) 50 a 60 gramos",
+      "B) 60 a 70 gramos",
+      "C) 70 a 80 gramos",
+      "D) 80 a 90 gramos",
+      "E) 90 a 100 gramos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El memorándum para designación de funciones debe detallar:",
+    opciones: [
+      "A) Únicamente el nombre del funcionario",
+      "B) Solo la fecha de inicio de funciones",
+      "C) Responsabilidades específicas, tiempo asignado y objetivos",
+      "D) Exclusivamente el cargo a desempeñar",
+      "E) Solamente la unidad de destino"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El memorándum para cambio de destinos debe incluir:",
+    opciones: [
+      "A) Solo el nuevo lugar de trabajo",
+      "B) Únicamente la fecha efectiva del cambio",
+      "C) Lugar de destino, fecha efectiva y razones de la reubicación",
+      "D) Exclusivamente las razones del traslado",
+      "E) Solamente el nombre del funcionario"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El tono del memorándum para felicitaciones debe ser:",
+    opciones: [
+      "A) Neutro y objetivo",
+      "B) Formal y distante",
+      "C) Positivo y motivador",
+      "D) Técnico y específico",
+      "E) Breve y directo únicamente"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En memorándums para sanciones disciplinarias, el lenguaje debe ser:",
+    opciones: [
+      "A) Duro y severo",
+      "B) Ambiguo para protección legal",
+      "C) Claro y respetuoso",
+      "D) Técnico y complejo",
+      "E) Breve sin explicaciones"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El memorándum para transcripciones se utiliza para:",
+    opciones: [
+      "A) Resumir documentos extensos",
+      "B) Reproducir literalmente contenido de leyes, reglamentos u oficios",
+      "C) Parafrasear disposiciones superiores",
+      "D) Sintetizar información relevante",
+      "E) Interpretar normas legales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En el saludo de un memorándum, es INCORRECTO escribir:",
+    opciones: [
+      "A) Señor Coronel:",
+      "B) Señora Mayor:",
+      "C) Sr. Coronel:",
+      "D) Señor Teniente:",
+      "E) Señorita Teniente:"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Se puede abreviar el cargo o grado en un memorándum únicamente cuando:",
+    opciones: [
+      "A) El documento es urgente",
+      "B) Lleva el nombre completo de la persona a continuación",
+      "C) Se trata de personal subalterno",
+      "D) El espacio es limitado",
+      "E) Nunca se debe abreviar"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En un memorándum para felicitaciones, la despedida apropiada sería:",
+    opciones: [
+      "A) Con este motivo, saludo a usted",
+      "B) Reiterándole mis felicitaciones, saludo a usted muy atentamente",
+      "C) Con este motivo, saludo a usted, atentamente",
+      "D) Exhortándole al cumplimiento, saludo atentamente",
+      "E) Sin más que agregar, me despido cordialmente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En las despedidas del memorándum, la palabra 'usted':",
+    opciones: [
+      "A) Siempre debe abreviarse como Ud.",
+      "B) Puede abreviarse como Vd.",
+      "C) No se abrevia en frases cortas",
+      "D) Se escribe en mayúsculas",
+      "E) Se omite por completo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las transcripciones en un memorándum deben limitarse a casos donde:",
+    opciones: [
+      "A) El documento original tenga más de tres páginas",
+      "B) Sea absolutamente indispensable que el destinatario conozca el contenido literal",
+      "C) La superioridad lo solicite verbalmente",
+      "D) Se trate de comunicaciones internacionales",
+      "E) El documento tenga más de seis meses de antigüedad"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Cuando no es necesaria una transcripción literal, se debe:",
+    opciones: [
+      "A) Omitir completamente la información",
+      "B) Elaborar un resumen claro y concreto del contenido",
+      "C) Adjuntar el documento original",
+      "D) Solicitar autorización superior para sintetizar",
+      "E) Enviar al destinatario directamente a la fuente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Las transcripciones en memorándum se escriben:",
+    opciones: [
+      "A) A doble espacio con sangrías",
+      "B) Centradas en la hoja",
+      "C) A renglón seguido, con comillas y guiones entre acápites",
+      "D) En letra cursiva para diferenciarlas",
+      "E) En una hoja anexa separada"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El informe policial es un documento que describe:",
+    opciones: [
+      "A) Únicamente procedimientos administrativos internos",
+      "B) Circunstancias relacionadas con hechos presuntamente delictivos",
+      "C) Exclusivamente cambios de personal",
+      "D) Solo felicitaciones y reconocimientos",
+      "E) Únicamente sanciones disciplinarias"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Los informes policiales son documentos donde:",
+    opciones: [
+      "A) La superioridad da órdenes al personal",
+      "B) El personal subalterno da a conocer actividades realizadas en investigación",
+      "C) Se archivan documentos confidenciales",
+      "D) Se registran únicamente detenciones",
+      "E) Se transcribe legislación vigente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Los informes se generan:",
+    opciones: [
+      "A) Únicamente por orden expresa de superiores",
+      "B) Solo cuando hay hechos delictivos graves",
+      "C) De propia iniciativa, por órdenes expresas o por disposiciones preexistentes",
+      "D) Exclusivamente al finalizar cada mes",
+      "E) Solamente cuando hay solicitud judicial"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las dimensiones del papel para informes policiales son:",
+    opciones: [
+      "A) 21 x 22 cm (tamaño memorándum)",
+      "B) 21 x 29.7 cm (tamaño carta)",
+      "C) 21.7 x 33 cm (tamaño oficio)",
+      "D) 20 x 25 cm (tamaño reducido)",
+      "E) 22 x 34 cm (tamaño legal)"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los informes de inteligencia se caracterizan por ser:",
+    opciones: [
+      "A) Públicos y accesibles",
+      "B) Breves y sin detalles",
+      "C) Confidenciales y secretos",
+      "D) Informales y verbales",
+      "E) Opcionales y no obligatorios"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Rodríguez & López (2020), un certificado es:",
+    opciones: [
+      "A) Un documento interno sin validez externa",
+      "B) Una comunicación informal entre unidades",
+      "C) Un documento que atestigua un hecho con validez legal y administrativa",
+      "D) Un registro temporal sin valor oficial",
+      "E) Una solicitud de información específica"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los certificados policiales generalmente se elaboran:",
+    opciones: [
+      "A) Por iniciativa de la superioridad únicamente",
+      "B) A solicitud del personal subalterno para trámites específicos",
+      "C) Mensualmente de manera obligatoria",
+      "D) Solo para procesos judiciales",
+      "E) Exclusivamente para personal retirado"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Los certificados están diseñados para confirmar hechos con:",
+    opciones: [
+      "A) Interpretación flexible según el caso",
+      "B) Aproximación a la realidad",
+      "C) Estricto apego a la normativa legal y autenticidad",
+      "D) Posibilidad de modificación posterior",
+      "E) Validez temporal limitada"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La validez de un certificado policial se garantiza mediante:",
+    opciones: [
+      "A) El número de copias emitidas",
+      "B) La firma y sello de la autoridad competente",
+      "C) El grosor del papel utilizado",
+      "D) La extensión del contenido",
+      "E) El archivo digital respaldatorio"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Las esquelas son textos que emite la superioridad para:",
+    opciones: [
+      "A) Sancionar faltas disciplinarias",
+      "B) Ordenar cambios de destino",
+      "C) Felicitar u ofrecer condolencias en acontecimientos personales",
+      "D) Solicitar informes de actividades",
+      "E) Transcribir disposiciones legales"
+    ],
+    correcta: [2]
+  },
+  //----------- BOLO 4 ------------------
+
+  {
+    texto: "Según la Ley N°734 Ley Orgánica de la Policía Boliviana (1985), el Estado Mayor Policial está conformado por:",
+    opciones: [
+      "A) Todos los Comandantes Departamentales",
+      "B) El conjunto de Directores Nacionales presididos por el Sub Comandante General",
+      "C) Los Jefes de Unidades Operativas",
+      "D) El personal de mayor antigüedad institucional",
+      "E) Los asesores jurídicos y técnicos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El Estado Mayor Policial también recibe la denominación de:",
+    opciones: [
+      "A) Estado Mayor Operativo",
+      "B) Consejo Superior Policial",
+      "C) Estado Mayor de Asesoramiento",
+      "D) Junta Directiva Policial",
+      "E) Comité Ejecutivo Institucional"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), los documentos del Estado Mayor Policial son:",
+    opciones: [
+      "A) De libre acceso para todo el personal",
+      "B) Documentos públicos institucionales",
+      "C) De uso exclusivo del manejo de los Jefes del Estado Mayor",
+      "D) Compartidos con organismos externos",
+      "E) Archivados sin uso práctico"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los dos documentos principales que emana del Estado Mayor Policial son:",
+    opciones: [
+      "A) Oficio y Memorándum",
+      "B) Informe y Certificado",
+      "C) Hoja de Recomendación y Apreciación de Estado Mayor",
+      "D) Acta y Esquela",
+      "E) Circular y Directiva"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Hoja de Recomendación se utiliza principalmente para analizar:",
+    opciones: [
+      "A) Únicamente ascensos de grado",
+      "B) Casos operativos de alto riesgo",
+      "C) Intereses y solicitudes personales de servidores policiales",
+      "D) Presupuestos departamentales",
+      "E) Sanciones disciplinarias graves"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre los temas que se abordan en la Hoja de Recomendación están:",
+    opciones: [
+      "A) Compra de equipamiento y vehículos",
+      "B) Diseño de estrategias operativas nacionales",
+      "C) Reincorporación, ascenso de grado y condecoraciones",
+      "D) Relaciones internacionales policiales",
+      "E) Capacitación de personal nuevo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), el Estado Mayor Policial en la Hoja de Recomendación:",
+    opciones: [
+      "A) Ordena directamente sin análisis previo",
+      "B) Pondera documentos y recomienda actitudes oportunas al Comandante General",
+      "C) Delega decisiones a los Comandantes Departamentales",
+      "D) Solicita asesoría jurídica externa obligatoria",
+      "E) Archiva los casos sin emitir sugerencias"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El cumplimiento de la Hoja de Recomendación es:",
+    opciones: [
+      "A) Opcional según criterio del Comandante",
+      "B) Sujeto a revisión posterior",
+      "C) Irrevocable al haber sido analizado por especialistas",
+      "D) Provisional hasta nueva reunión",
+      "E) Válido solo por 30 días"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Apreciación de Estado Mayor Policial es un documento de carácter:",
+    opciones: [
+      "A) Exclusivamente administrativo",
+      "B) Analítico, comparativo y apreciativo",
+      "C) Informativo sin análisis",
+      "D) Únicamente estadístico",
+      "E) Protocolar y ceremonial"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Apreciación de Estado Mayor Policial trata temas relacionados con:",
+    opciones: [
+      "A) Únicamente aspectos económicos institucionales",
+      "B) Solo personal y recursos humanos",
+      "C) Temas sociales, políticos, económicos e internos que atañen a la institución",
+      "D) Exclusivamente relaciones internacionales",
+      "E) Únicamente presupuestos y finanzas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Apreciación de Estado Mayor Policial realiza análisis operativos:",
+    opciones: [
+      "A) Solo de corto plazo y rutinarios",
+      "B) Únicamente reactivos ante crisis",
+      "C) De largo alcance y en situación de riesgo para la seguridad interna",
+      "D) Exclusivamente de casos judiciales",
+      "E) Solo cuando hay solicitud externa"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Para la elaboración de la Apreciación de Estado Mayor Policial, según Flores (2004):",
+    opciones: [
+      "A) Solo interviene el Sub Comandante General",
+      "B) Participan únicamente asesores externos",
+      "C) Intervienen todas las áreas o Direcciones Nacionales según su especialidad",
+      "D) Es responsabilidad exclusiva del área jurídica",
+      "E) Solo participan los Comandantes Departamentales"
+    ],
+    correcta: [2]
+  },
+  // ----------------- BOLO 5
+  {
+    texto: "Según el Artículo 251 de la Constitución Política del Estado, la Policía Boliviana tiene como misión específica:",
+    opciones: [
+      "A) La administración de justicia penal",
+      "B) La defensa territorial y soberanía nacional",
+      "C) La defensa de la sociedad, conservación del Orden Público y cumplimiento de leyes",
+      "D) La investigación exclusiva de delitos graves",
+      "E) La coordinación con fuerzas militares"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), los documentos operativos se elaboran después de:",
+    opciones: [
+      "A) Recibir órdenes directas del gobierno",
+      "B) Hacer un estudio previo de acontecimientos críticos",
+      "C) Consultar con organismos internacionales",
+      "D) Evaluar el presupuesto disponible",
+      "E) Realizar encuestas a la población"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La elaboración de documentos policiales operacionales está a cargo del área denominada:",
+    opciones: [
+      "A) Inteligencia y Análisis",
+      "B) Recursos Humanos y Personal",
+      "C) Planeamiento y Operaciones",
+      "D) Comunicaciones y Relaciones",
+      "E) Logística y Abastecimiento"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "¿Cuál de los siguientes NO es un documento de carácter operacional e instructivo?",
+    opciones: [
+      "A) Plan de Operaciones",
+      "B) Orden Preparatoria",
+      "C) Memorándum de felicitaciones",
+      "D) Plan Operativo Anual",
+      "E) Directivas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El Plan de Operaciones contiene, según Flores (2004):",
+    opciones: [
+      "A) Únicamente el presupuesto asignado",
+      "B) Solo la lista de personal involucrado",
+      "C) Acciones metódicas con instrucciones para cumplir la misión específica",
+      "D) Exclusivamente el cronograma de actividades",
+      "E) Solamente los antecedentes del caso"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los Planes de Operaciones por lo general son emitidos por:",
+    opciones: [
+      "A) Los Comandantes de cada Distrito Policial",
+      "B) La Dirección Nacional de Planeamiento y Operaciones",
+      "C) El Ministerio de Gobierno exclusivamente",
+      "D) Los Organismos de Inteligencia",
+      "E) Las Secretarías Departamentales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La elaboración de Planes de Operaciones está supeditada a:",
+    opciones: [
+      "A) El calendario anual de actividades",
+      "B) Las solicitudes del personal policial",
+      "C) Los acontecimientos sociales o delictivos considerados prioritarios",
+      "D) El presupuesto disponible únicamente",
+      "E) Las recomendaciones internacionales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Orden de Operaciones se diferencia del Plan de Operaciones porque:",
+    opciones: [
+      "A) Tiene mayor alcance territorial",
+      "B) Requiere más personal involucrado",
+      "C) Es más directa, corta y orientada a acciones de menor alcance",
+      "D) Necesita aprobación del Comando General",
+      "E) Solo se usa en situaciones de emergencia"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las Órdenes de Operaciones son elaboradas principalmente por:",
+    opciones: [
+      "A) El Comando General de Policía",
+      "B) Los Organismos y Unidades Operativas a través de Planeamiento y Operaciones",
+      "C) El Ministerio de Gobierno",
+      "D) Las Direcciones Nacionales exclusivamente",
+      "E) Los asesores técnicos externos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Servicio Ordinario, según Flores (2004), se ejecuta:",
+    opciones: [
+      "A) Solo en fines de semana",
+      "B) Únicamente en situaciones de emergencia",
+      "C) Diariamente para especificar funciones del servicio",
+      "D) Una vez por semana",
+      "E) Solo cuando hay eventos especiales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El objetivo de la Orden de Servicio Ordinario es:",
+    opciones: [
+      "A) Asignar ascensos y promociones",
+      "B) Especificar funciones y recordar actividades para evitar descuidos",
+      "C) Programar vacaciones del personal",
+      "D) Distribuir equipamiento nuevo",
+      "E) Realizar evaluaciones de desempeño"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Servicio Extraordinario surge cuando:",
+    opciones: [
+      "A) Hay cambios en el personal directivo",
+      "B) Se requiere cubrir actividades sociales como eventos deportivos o religiosos",
+      "C) Ocurren desastres naturales únicamente",
+      "D) Hay déficit presupuestario",
+      "E) Se realiza capacitación al personal"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según Flores (2004), la Orden de Servicio Extraordinario debe especificar:",
+    opciones: [
+      "A) Solo el número de efectivos requeridos",
+      "B) Únicamente la fecha del evento",
+      "C) Motivo, tipo de acontecimiento, fecha, hora y disposiciones especiales",
+      "D) Solamente el lugar del evento",
+      "E) Solo las disposiciones generales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Orden de Servicio Extraordinario es firmada por:",
+    opciones: [
+      "A) Únicamente el Comandante General",
+      "B) El Comandante y el Jefe de Planeamiento y Operaciones de la Unidad",
+      "C) Todos los oficiales de la unidad",
+      "D) El Jefe de Personal exclusivamente",
+      "E) El Ministro de Gobierno"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Servicio Especial se caracteriza porque:",
+    opciones: [
+      "A) Es de conocimiento público obligatorio",
+      "B) Se publica en medios de comunicación",
+      "C) La misión es de mucha reserva y el accionar debe ser rápido y efectivo",
+      "D) Involucra a todo el personal policial",
+      "E) Requiere más de 30 días de planificación"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), la Orden de Servicio Especial puede ejecutarse para:",
+    opciones: [
+      "A) Eventos deportivos masivos",
+      "B) Ceremonias protocolares rutinarias",
+      "C) Acciones contra organizaciones delincuenciales y narcotráfico",
+      "D) Capacitaciones internas del personal",
+      "E) Auditorías administrativas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Orden de Servicio Especial es propia de:",
+    opciones: [
+      "A) Todos los Distritos Policiales",
+      "B) Las oficinas administrativas",
+      "C) Las Unidades Especiales de la Policía Boliviana",
+      "D) Los Comandos Departamentales únicamente",
+      "E) Las áreas de recursos humanos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Orden Preparatoria tiene como propósito que las unidades comprometidas:",
+    opciones: [
+      "A) Soliciten presupuesto adicional",
+      "B) Conozcan el alcance de la misión y preparen medidas inmediatas",
+      "C) Realicen evaluaciones del personal",
+      "D) Archiven documentación anterior",
+      "E) Coordinen con autoridades civiles"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El Plan Operativo Anual (P.O.A.) también es llamado:",
+    opciones: [
+      "A) Programa de Capacitación Anual",
+      "B) Plan de Desarrollo Institucional",
+      "C) Plan de trabajo o programa de operaciones anual",
+      "D) Cronograma de Personal",
+      "E) Agenda Operativa Mensual"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), el P.O.A. especifica:",
+    opciones: [
+      "A) Únicamente el presupuesto anual",
+      "B) Solo los ascensos programados",
+      "C) Actividades prioritarias con cronograma y objetivos de la gestión",
+      "D) Exclusivamente las necesidades de personal",
+      "E) Solamente las capacitaciones programadas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El P.O.A. es elaborado por:",
+    opciones: [
+      "A) Solo el Comando General",
+      "B) Únicamente las Direcciones Nacionales",
+      "C) Los Comandos Departamentales, Organismos y Unidades Operativas",
+      "D) Asesores externos contratados",
+      "E) El Ministerio de Gobierno exclusivamente"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las Directivas, según Flores (2004), se usan para:",
+    opciones: [
+      "A) Sancionar al personal subalterno",
+      "B) La administración de recursos humanos y operativos con objetivos limitados",
+      "C) Realizar inventarios de equipamiento",
+      "D) Programar vacaciones anuales",
+      "E) Evaluar desempeño individual"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Las Directivas son elaboradas principalmente por:",
+    opciones: [
+      "A) Cada Distrito Policial de manera independiente",
+      "B) Los Comandos Regionales únicamente",
+      "C) Las Direcciones Nacionales del Comando General",
+      "D) Las unidades operativas locales",
+      "E) Comisiones especiales temporales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El alcance de las Directivas elaboradas por el Comando General es:",
+    opciones: [
+      "A) Solo la ciudad de La Paz",
+      "B) Únicamente los Comandos Departamentales",
+      "C) Todo el territorio nacional a través de los Comandos Departamentales",
+      "D) Solamente las unidades especiales",
+      "E) Únicamente las capitales de departamento"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La asistencia a actos conmemorativos institucionales es importante porque:",
+    opciones: [
+      "A) Es obligatoria sin excepción",
+      "B) Genera bonificaciones económicas",
+      "C) Demuestra respeto y gratitud a hechos históricos institucionales",
+      "D) Permite ascensos automáticos",
+      "E) Reduce sanciones disciplinarias"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los documentos de asistencia y protocolo permiten:",
+    opciones: [
+      "A) Sancionar ausencias del personal",
+      "B) Comunicar o invitar al personal a actos sociales e institucionales",
+      "C) Evaluar el desempeño laboral",
+      "D) Asignar recursos económicos",
+      "E) Distribuir equipamiento policial"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Guarnición, según Flores (2004), es:",
+    opciones: [
+      "A) Una sugerencia opcional de asistencia",
+      "B) Un documento de carácter obligatorio y alcance distrital",
+      "C) Una invitación exclusiva para oficiales",
+      "D) Un documento de uso externo únicamente",
+      "E) Una recomendación sin consecuencias"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Guarnición instruye al personal a:",
+    opciones: [
+      "A) Realizar operativos especiales",
+      "B) Asistir a actos institucionales y sociales del país o departamento",
+      "C) Solicitar permisos especiales",
+      "D) Participar en capacitaciones obligatorias",
+      "E) Presentar informes mensuales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Oficiales se utiliza para:",
+    opciones: [
+      "A) Sancionar oficiales de alto rango",
+      "B) Comunicar asistencia a actos internos de Jefes y Oficiales",
+      "C) Designar nuevos comandantes",
+      "D) Aprobar ascensos de grado",
+      "E) Autorizar operaciones especiales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden de Oficiales se realiza a nivel de:",
+    opciones: [
+      "A) Todo el personal policial sin distinción",
+      "B) Solo personal subalterno",
+      "C) Jefes y Oficiales de plana de mando y administración",
+      "D) Únicamente el Comandante General",
+      "E) Personal civil invitado"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), las invitaciones tienen por objetivo:",
+    opciones: [
+      "A) Notificar sanciones disciplinarias",
+      "B) Invitar autoridades a acontecimientos institucionales respetando normas protocolares",
+      "C) Solicitar apoyo presupuestario",
+      "D) Convocar a reuniones de emergencia",
+      "E) Distribuir documentación clasificada"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El departamento facultado para condecorar al personal policial depende de:",
+    opciones: [
+      "A) Cada Comando Departamental independientemente",
+      "B) El Ministerio de Gobierno",
+      "C) La Dirección Nacional de Comunicaciones y Relaciones Internacionales",
+      "D) Los Organismos Operativos locales",
+      "E) Comisiones especiales temporales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las condecoraciones 'De la Orden de la Policía Boliviana' al Mérito incluyen:",
+    opciones: [
+      "A) Solo Caballero y Oficial",
+      "B) Únicamente Gran Cruz",
+      "C) Caballero, Oficial, Comendador, Gran Oficial y Gran Cruz",
+      "D) Solo categorías para oficiales superiores",
+      "E) Únicamente Comendador y Gran Oficial"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las condecoraciones al Mérito a la Constancia Policial se otorgan a:",
+    opciones: [
+      "A) 5, 15, 20 y 30 años",
+      "B) 10, 20, 25 y 30 años",
+      "C) Solo al retiro del servicio",
+      "D) 15, 20 y 25 años únicamente",
+      "E) Cada 5 años de servicio"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Las Menciones Honoríficas se otorgan en reconocimiento a:",
+    opciones: [
+      "A) Años de servicio cumplidos",
+      "B) Actos de valentía excepcional",
+      "C) El desempeño policial durante la gestión",
+      "D) Logros académicos exclusivamente",
+      "E) Participación en operativos especiales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La documentación clasificada es necesaria cuando:",
+    opciones: [
+      "A) Se tramitan ascensos de grado",
+      "B) Se pone en riesgo la seguridad interna o se investiga narcotráfico",
+      "C) Se realizan auditorías administrativas",
+      "D) Se programan eventos públicos",
+      "E) Se actualizan datos de personal"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Los niveles de clasificación de información son:",
+    opciones: [
+      "A) Alto, Medio y Bajo",
+      "B) Primario, Secundario y Terciario",
+      "C) Ultrasecreta, Secreta, Reservada o Confidencial",
+      "D) Público, Restringido y Privado",
+      "E) Nivel 1, 2, 3 y 4"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Flores (2004), los documentos cifrados se usan para:",
+    opciones: [
+      "A) Reducir costos de comunicación",
+      "B) Obtener protección total mientras personas desautorizadas no puedan estudiarlos",
+      "C) Facilitar el archivo de documentos",
+      "D) Agilizar procesos administrativos",
+      "E) Cumplir requisitos legales únicamente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La criptografía proviene del griego y significa:",
+    opciones: [
+      "A) Escritura rápida",
+      "B) Código secreto",
+      "C) Escondido y escritura",
+      "D) Mensaje cifrado",
+      "E) Comunicación segura"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El empleo de criptografía en investigaciones policiales es necesario porque:",
+    opciones: [
+      "A) Es más económico que otros sistemas",
+      "B) Los medios técnicos modernos pueden ser interceptados",
+      "C) Lo exige la ley obligatoriamente",
+      "D) Facilita el trabajo administrativo",
+      "E) Reduce el tiempo de investigación"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La documentación de registro y control es utilizada por unidades que realizan:",
+    opciones: [
+      "A) Únicamente trabajo administrativo",
+      "B) Servicios de 24 horas diarios",
+      "C) Solo funciones de investigación",
+      "D) Exclusivamente labores de capacitación",
+      "E) Únicamente gestión de recursos humanos"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Orden del Día, según Flores (2004), tiene la finalidad de:",
+    opciones: [
+      "A) Registrar asistencia del personal",
+      "B) Dar a conocer disposiciones de superioridad para ejecución inmediata",
+      "C) Programar vacaciones del personal",
+      "D) Evaluar desempeño mensual",
+      "E) Solicitar equipamiento nuevo"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "A través de la Orden del Día se hacen:",
+    opciones: [
+      "A) Solo felicitaciones al personal",
+      "B) Únicamente cambios de destino",
+      "C) Designaciones de servicio de guardia y sanciones disciplinarias",
+      "D) Exclusivamente ascensos de grado",
+      "E) Solo transcripciones de leyes"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Orden del Día se publica:",
+    opciones: [
+      "A) Semanalmente los lunes",
+      "B) Mensualmente al inicio del mes",
+      "C) Cada día, leyéndose delante del personal formado o reunido",
+      "D) Solo cuando hay novedades importantes",
+      "E) Trimestralmente para planificación"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El Libro de Novedades de Vigilancia registra:",
+    opciones: [
+      "A) Solo arrestos y detenciones",
+      "B) Únicamente visitas oficiales",
+      "C) Todas las novedades del servicio de guardia durante 24 horas",
+      "D) Exclusivamente relevo de turnos",
+      "E) Solo aprehensiones realizadas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El Libro de Novedades Diario, según Flores (2004), tiene un alcance que abarca:",
+    opciones: [
+      "A) Solo la Comandancia de Guardia",
+      "B) Únicamente las oficinas administrativas",
+      "C) Todas las dependencias y oficinas de la unidad operativa",
+      "D) Solo el área de investigaciones",
+      "E) Únicamente servicios externos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Libreta de Control de Vigilancia es utilizada por personal que:",
+    opciones: [
+      "A) Realiza trabajo administrativo exclusivamente",
+      "B) Desarrolla servicio de seguridad en instalaciones",
+      "C) Solo efectúa patrullajes vehiculares",
+      "D) Únicamente investiga delitos",
+      "E) Solo trabaja en oficinas centrales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Guía del Patrullero contiene:",
+    opciones: [
+      "A) Solo números telefónicos de emergencia",
+      "B) Únicamente el plano de la ciudad",
+      "C) Acciones a tomar en situaciones específicas y números de urgencia",
+      "D) Exclusivamente normativa legal",
+      "E) Solo procedimientos de detención"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Libreta del Patrullero se utiliza para:",
+    opciones: [
+      "A) Solicitar vacaciones y permisos",
+      "B) Anotar información de hechos policiales atendidos",
+      "C) Registrar horas de servicio únicamente",
+      "D) Controlar combustible del vehículo",
+      "E) Programar mantenimientos vehiculares"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La documentación absolutizada se denomina así porque:",
+    opciones: [
+      "A) Tiene clasificación de máxima seguridad",
+      "B) Solo la usa el Comando General",
+      "C) No tiene clasificación específica pero es indispensable",
+      "D) Es de uso exclusivo de oficiales",
+      "E) Requiere autorización especial"
+    ],
+    correcta: [2]
+  },
+
+  // ------------BOLO 6 --------------------
+  {
+    texto: "Según la Policía Nacional del Perú (2020), la figura del secretario en la oficina policial es determinante para:",
+    opciones: [
+      "A) Aumentar el presupuesto institucional",
+      "B) Mantener una comunicación institucional efectiva, segura y formal",
+      "C) Reducir el personal operativo",
+      "D) Simplificar los procesos judiciales",
+      "E) Eliminar jerarquías administrativas"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La administración documental en una institución policial es fundamental para garantizar:",
+    opciones: [
+      "A) La reducción de costos operativos",
+      "B) La eliminación de trámites burocráticos",
+      "C) La transparencia, el orden y la eficacia del servicio",
+      "D) La automatización total de procesos",
+      "E) La descentralización administrativa"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según la Policía Nacional de Bolivia (2020), las actividades que ejecuta la institución deben estar:",
+    opciones: [
+      "A) Publicadas en medios de comunicación",
+      "B) Aprobadas por organismos internacionales",
+      "C) Debidamente registradas y evaluadas para su posterior archivo",
+      "D) Supervisadas por autoridades civiles",
+      "E) Certificadas por entidades privadas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La correspondencia policial es particularmente importante en:",
+    opciones: [
+      "A) La elaboración de presupuestos anuales",
+      "B) Labores de investigación y registro de antecedentes personales o prontuariales",
+      "C) La capacitación del personal nuevo",
+      "D) Las relaciones con medios de comunicación",
+      "E) La gestión de recursos humanos exclusivamente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según el Ministerio del Interior de Colombia (2019), la correspondencia oficial policial constituye:",
+    opciones: [
+      "A) Un requisito opcional para unidades operativas",
+      "B) La herramienta por excelencia para transmitir órdenes y disposiciones",
+      "C) Un procedimiento secundario en la gestión",
+      "D) Una formalidad sin impacto operativo",
+      "E) Un archivo histórico institucional"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según Pereira et al (2021), la función administrativa en la Policía es:",
+    opciones: [
+      "A) Un complemento prescindible",
+      "B) Una tarea exclusiva de personal civil",
+      "C) Un componente esencial que permite funcionar con lógica y trazabilidad",
+      "D) Un requisito únicamente legal",
+      "E) Una actividad secundaria y opcional"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El secretariado es definido como:",
+    opciones: [
+      "A) Una función exclusivamente mecanográfica",
+      "B) Un cargo temporal sin especialización",
+      "C) Una disciplina que agrupa conocimientos para asistir administrativa y documentalmente",
+      "D) Una actividad de apoyo logístico únicamente",
+      "E) Un puesto de trabajo sin requerimientos técnicos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según la Policía Nacional del Perú (2020), el secretariado incluye actividades como:",
+    opciones: [
+      "A) Solo archivo de documentos",
+      "B) Únicamente redacción de informes",
+      "C) Redacción, archivo, recepción, distribución de documentos y asistencia al mando",
+      "D) Exclusivamente atención telefónica",
+      "E) Solo gestión de agenda"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El Ministerio del Interior del Ecuador (2018) define al secretariado como una función que permite:",
+    opciones: [
+      "A) La reducción de personal administrativo",
+      "B) La eliminación de trámites presenciales",
+      "C) La organización, flujo y resguardo de información institucional",
+      "D) La automatización completa de procesos",
+      "E) La descentralización de decisiones"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Pereira et al (2021), el secretariado moderno:",
+    opciones: [
+      "A) Solo ejecuta tareas mecanográficas",
+      "B) Se limita al archivo de documentos",
+      "C) Asume un rol estratégico gestionando agendas y facilitando decisiones",
+      "D) Realiza únicamente funciones de mensajería",
+      "E) Carece de responsabilidad en la toma de decisiones"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La secretaría como unidad organizativa tiene a su cargo:",
+    opciones: [
+      "A) Solo la atención al público",
+      "B) Únicamente el mantenimiento de instalaciones",
+      "C) La gestión de correspondencia oficial, archivo y coordinación de actividades",
+      "D) Exclusivamente la elaboración de informes",
+      "E) Solo el control de asistencia del personal"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según el Ministerio del Interior del Ecuador (2018), la secretaría es el órgano encargado de:",
+    opciones: [
+      "A) Evaluar el desempeño del personal",
+      "B) Centralizar y canalizar la documentación que ingresa y egresa",
+      "C) Administrar el presupuesto institucional",
+      "D) Realizar operativos policiales",
+      "E) Capacitar al personal operativo"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La Policía Nacional del Perú (2020) afirma que la secretaría es responsable de:",
+    opciones: [
+      "A) Solo recibir documentos externos",
+      "B) Únicamente archivar información histórica",
+      "C) Organizar información, sistematizar correspondencia y conservar archivos",
+      "D) Exclusivamente atender visitas",
+      "E) Solo elaborar estadísticas mensuales"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Pereira y Salazar (2021), la secretaría debe entenderse como:",
+    opciones: [
+      "A) Solo un espacio físico de trabajo",
+      "B) Un depósito de documentos antiguos",
+      "C) Una estructura funcional donde confluyen procesos clave de comunicación",
+      "D) Una oficina de atención al público",
+      "E) Un archivo histórico institucional"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El secretario es el funcionario responsable de:",
+    opciones: [
+      "A) Únicamente recibir correspondencia",
+      "B) Solo archivar documentos históricos",
+      "C) Gestionar, organizar y controlar procesos documentales y administrativos",
+      "D) Exclusivamente atender llamadas telefónicas",
+      "E) Solo elaborar informes estadísticos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según el Manual de Procedimientos del Ecuador (2021), el secretario debe asegurar:",
+    opciones: [
+      "A) Solo la limpieza de oficinas",
+      "B) Únicamente el control de asistencia",
+      "C) El cumplimiento de normas institucionales en correspondencia y archivo",
+      "D) Exclusivamente la atención de visitas",
+      "E) Solo la distribución de uniformes"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La Policía Nacional del Perú (2020) precisa que el secretario es:",
+    opciones: [
+      "A) Un mensajero institucional",
+      "B) El enlace administrativo entre el mando y las unidades",
+      "C) Un auxiliar de limpieza",
+      "D) Un guardián de instalaciones",
+      "E) Un chofer del mando superior"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según Pereira y Salazar (2021), el secretario moderno debe poseer:",
+    opciones: [
+      "A) Solo habilidades mecanográficas básicas",
+      "B) Únicamente conocimientos de archivo",
+      "C) Habilidades técnicas, competencias comunicacionales y criterio ético",
+      "D) Exclusivamente experiencia operativa",
+      "E) Solo conocimientos informáticos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El Manual de Normas del Ecuador (2021) establece que el secretario policial debe tener:",
+    opciones: [
+      "A) Solo experiencia en operativos",
+      "B) Únicamente conocimientos jurídicos",
+      "C) Habilidades en redacción, gestión documental y actuar con ética",
+      "D) Exclusivamente título universitario",
+      "E) Solo antigüedad institucional"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El conocimiento de las Ciencias Policiales por parte del Secretario abarca áreas como:",
+    opciones: [
+      "A) Solo criminalística forense",
+      "B) Únicamente derecho penal",
+      "C) Criminología, criminalística, derecho penal y técnicas de investigación",
+      "D) Exclusivamente normativa administrativa",
+      "E) Solo doctrina policial básica"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El dominio de las Ciencias Policiales permite al Secretario:",
+    opciones: [
+      "A) Realizar investigaciones criminales directamente",
+      "B) Actuar con pertinencia frente a situaciones administrativas y operativas",
+      "C) Sustituir al comandante de unidad",
+      "D) Dirigir operativos policiales",
+      "E) Ejercer funciones jurisdiccionales"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El conocimiento de Ciencias Policiales facilita al Secretario la interacción con:",
+    opciones: [
+      "A) Solo el personal subalterno",
+      "B) Únicamente otros secretarios",
+      "C) Autoridades policiales, fiscales y judiciales",
+      "D) Exclusivamente proveedores externos",
+      "E) Solo personal administrativo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre las características personales requeridas, el secretario debe tener conocimientos de:",
+    opciones: [
+      "A) Solo mecanografía básica",
+      "B) Únicamente archivo manual",
+      "C) Gramática, ortografía, mecanografía y contabilidad administrativa",
+      "D) Exclusivamente atención telefónica",
+      "E) Solo redacción informal"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La discreción como cualidad individual del secretario significa:",
+    opciones: [
+      "A) Ser callado en toda circunstancia",
+      "B) Evitar todo tipo de comunicación",
+      "C) Ser una persona confiable",
+      "D) Trabajar de manera aislada",
+      "E) No tener contacto con superiores"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La lealtad como cualidad del secretario equivale a:",
+    opciones: [
+      "A) Obediencia ciega",
+      "B) Sumisión absoluta",
+      "C) Fidelidad",
+      "D) Dependencia emocional",
+      "E) Ausencia de criterio propio"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La diplomacia en el secretario se refiere a:",
+    opciones: [
+      "A) Tener conocimientos de relaciones internacionales",
+      "B) Hablar varios idiomas extranjeros",
+      "C) Saber hallar oportunidades cuando otros ven dificultades",
+      "D) Realizar viajes al exterior",
+      "E) Mantener contactos con embajadas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La exactitud como cualidad se refiere a:",
+    opciones: [
+      "A) Solo llegar puntualmente al trabajo",
+      "B) Únicamente escribir sin errores",
+      "C) Correcta ortografía, orden en archivo, puntualidad en horarios",
+      "D) Exclusivamente cumplir plazos",
+      "E) Solo ser preciso en números"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según el documento, la personalidad adecuada del secretario se desarrolla:",
+    opciones: [
+      "A) Solo con títulos académicos",
+      "B) Únicamente con experiencia laboral",
+      "C) Practicando y aplicando conocimientos en el trabajo diario",
+      "D) Exclusivamente con capacitaciones teóricas",
+      "E) Solo con antigüedad en el cargo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre las funciones generales del secretario está:",
+    opciones: [
+      "A) Realizar operativos policiales",
+      "B) Brindar apoyo administrativo y documental al mando superior",
+      "C) Conducir vehículos institucionales",
+      "D) Realizar investigaciones criminales",
+      "E) Impartir capacitaciones al personal"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Entre las funciones específicas del secretario está:",
+    opciones: [
+      "A) Solo atender llamadas telefónicas",
+      "B) Únicamente archivar documentos antiguos",
+      "C) Redacción de oficios, memorándums, esquelas y administración de correspondencia",
+      "D) Exclusivamente hacer fotocopias",
+      "E) Solo limpiar la oficina"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El secretario debe tener un registro de personalidades que incluya:",
+    opciones: [
+      "A) Solo nombres y apellidos",
+      "B) Únicamente números telefónicos",
+      "C) Nombres, teléfonos, domicilios y direcciones",
+      "D) Exclusivamente cargos institucionales",
+      "E) Solo correos electrónicos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El secretario debe tener conocimiento básico de relaciones públicas para:",
+    opciones: [
+      "A) Organizar eventos sociales únicamente",
+      "B) Reemplazar al jefe de prensa",
+      "C) Un excelente desenvolvimiento de funciones en la oficina",
+      "D) Atender medios de comunicación exclusivamente",
+      "E) Dirigir campañas publicitarias"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El manejo eficiente de la correspondencia implica conocimiento de:",
+    opciones: [
+      "A) Solo mecanografía básica",
+      "B) Únicamente archivo manual",
+      "C) Redacción, registro y archivo",
+      "D) Exclusivamente computación",
+      "E) Solo atención telefónica"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La organización del archivo de correspondencia puede realizarse:",
+    opciones: [
+      "A) Solo alfabéticamente",
+      "B) Únicamente por fechas",
+      "C) Alfabéticamente, numéricamente, cronológicamente o por tipo de documento",
+      "D) Exclusivamente por importancia",
+      "E) Solo por orden de llegada"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El conocimiento de la documentación policial por parte del secretario incluye:",
+    opciones: [
+      "A) Solo oficios y memorándums",
+      "B) Únicamente informes técnicos",
+      "C) Formato específico de oficios, memorándums, esquelas, radiogramas",
+      "D) Exclusivamente actas policiales",
+      "E) Solo certificados de servicio"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los componentes clásicos de oficina incluyen:",
+    opciones: [
+      "A) Solo computadoras modernas",
+      "B) Únicamente teléfonos celulares",
+      "C) Escritorios, estantes, mesas de reuniones y archivadores",
+      "D) Exclusivamente equipos electrónicos",
+      "E) Solo sistemas de vigilancia"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre los componentes modernos y de tecnología están:",
+    opciones: [
+      "A) Solo lápices y papel",
+      "B) Únicamente archivadores manuales",
+      "C) Computadoras, impresoras, scanner, fax y fotocopiadoras",
+      "D) Exclusivamente libros de registro",
+      "E) Solo teléfonos de línea"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las oficinas centrales en una dependencia policial incluyen:",
+    opciones: [
+      "A) Solo almacenes y cocina",
+      "B) Únicamente compañías operativas",
+      "C) Despacho del jefe, secretaría general y salón de reuniones",
+      "D) Exclusivamente central de comunicaciones",
+      "E) Solo oficinas de personal subalterno"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Las oficinas operativas comprenden:",
+    opciones: [
+      "A) Solo el despacho del jefe",
+      "B) Únicamente oficinas administrativas",
+      "C) Compañías operativas, central de comunicación y operaciones policiales",
+      "D) Exclusivamente archivo central",
+      "E) Solo sala de reuniones"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El secretario debe procurar que su zona de trabajo:",
+    opciones: [
+      "A) Sea completamente independiente del despacho del jefe",
+      "B) Esté ubicada lejos de la oficina principal",
+      "C) Quede en armonía con la dependencia del jefe guardando orden y vistosidad",
+      "D) Sea más grande que la oficina del comandante",
+      "E) Esté decorada según gustos personales únicamente"
+    ],
+    correcta: [2]
+  },
+  // ------------ BOLO 7 -----------------------
+  {
+    texto: "La palabra 'archivo' proviene del latín 'archivum', que a su vez deriva del griego 'archeión', que significa:",
+    opciones: [
+      "A) Lugar de almacenamiento",
+      "B) Principio u origen",
+      "C) Documento antiguo",
+      "D) Registro oficial",
+      "E) Custodia segura"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La archivística es la ciencia que se encarga de:",
+    opciones: [
+      "A) Solo digitalizar documentos antiguos",
+      "B) Únicamente clasificar información",
+      "C) Establecer normas para formar, organizar, conservar y utilizar archivos",
+      "D) Exclusivamente destruir documentación obsoleta",
+      "E) Solo administrar bibliotecas públicas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según Fuster (2000), la archivística se ocupa de los archivos estableciendo:",
+    opciones: [
+      "A) Solo técnicas de almacenamiento físico",
+      "B) Únicamente métodos de digitalización",
+      "C) Principios inalterables y técnicas de gestión documental",
+      "D) Exclusivamente normas de seguridad",
+      "E) Solo procedimientos de destrucción"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La archivística es una disciplina de:",
+    opciones: [
+      "A) Las Ciencias Jurídicas exclusivamente",
+      "B) Las Ciencias de la Documentación e Información",
+      "C) Las Ciencias Administrativas únicamente",
+      "D) Las Ciencias Computacionales",
+      "E) Las Ciencias Históricas solamente"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El principio de procedencia establece que:",
+    opciones: [
+      "A) Los documentos deben ordenarse por fecha",
+      "B) Los documentos de una misma fuente deben mantenerse juntos",
+      "C) Todos los documentos deben mezclarse",
+      "D) Solo importa el contenido del documento",
+      "E) Los documentos deben separarse por tipo"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La procedencia se refiere a:",
+    opciones: [
+      "A) El lugar físico donde se guarda el documento",
+      "B) La fecha de creación del documento",
+      "C) La fuente o quién creó o poseyó los documentos antes de su llegada al archivo",
+      "D) El formato del documento",
+      "E) El idioma del documento"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Mantener la procedencia de los documentos es crucial para:",
+    opciones: [
+      "A) Reducir costos de almacenamiento",
+      "B) Facilitar la destrucción de documentos",
+      "C) Proteger la integridad y autenticidad del conjunto documental",
+      "D) Simplificar el trabajo del archivista",
+      "E) Cumplir requisitos legales únicamente"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El principio de orden original establece que:",
+    opciones: [
+      "A) Se debe reorganizar completamente la colección",
+      "B) Los documentos deben ordenarse alfabéticamente siempre",
+      "C) Se debe mantener el esquema de organización establecido por el creador",
+      "D) El archivo puede cambiar el orden libremente",
+      "E) Solo importa el orden cronológico"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El orden original es importante porque:",
+    opciones: [
+      "A) Reduce el tiempo de archivo",
+      "B) Simplifica la catalogación",
+      "C) Agrega contexto y ofrece información sobre el proceso de creación",
+      "D) Facilita la digitalización",
+      "E) Reduce costos operativos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El principio de autenticidad significa que:",
+    opciones: [
+      "A) El documento es original y no una copia",
+      "B) El documento tiene firma notarizada",
+      "C) Una cosa es lo que se dice que es",
+      "D) El documento tiene más de 50 años",
+      "E) El documento está en buen estado"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La autenticidad es especialmente importante para documentos que:",
+    opciones: [
+      "A) Son muy antiguos",
+      "B) Están digitalizados",
+      "C) Tienen un valor evidenciario importante",
+      "D) Son de gran tamaño",
+      "E) Están en idiomas extranjeros"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Los archivos protegen la autenticidad de documentos manteniendo:",
+    opciones: [
+      "A) Solo copias digitales",
+      "B) Únicamente el documento físico original",
+      "C) Un récord preciso de procedencia e historial de custodia",
+      "D) Exclusivamente fotografías del documento",
+      "E) Solo la fecha de ingreso al archivo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La valoración en archivística se refiere a:",
+    opciones: [
+      "A) El precio comercial del documento",
+      "B) Solo la antigüedad del material",
+      "C) La evaluación de material para adquisición, retención o prioridades de preservación",
+      "D) Únicamente el estado físico del documento",
+      "E) Solo el tamaño del archivo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre los factores para valorar material de archivo están:",
+    opciones: [
+      "A) Solo el costo de almacenamiento",
+      "B) Únicamente la antigüedad",
+      "C) Prioridades de investigadores, valor histórico y rareza",
+      "D) Exclusivamente el volumen de documentos",
+      "E) Solo la procedencia geográfica"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El principio de fijeza se refiere a que:",
+    opciones: [
+      "A) Los documentos deben permanecer en el mismo lugar",
+      "B) Los archivos no pueden moverse de edificio",
+      "C) Los documentos conservan su contenido y estructura sin alteración",
+      "D) El horario de atención es fijo",
+      "E) Los documentos tienen un precio fijo"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La fijeza se usa con frecuencia en el contexto de:",
+    opciones: [
+      "A) Documentos históricos únicamente",
+      "B) Archivos físicos tradicionales",
+      "C) Documentos digitales",
+      "D) Documentos legales exclusivamente",
+      "E) Fotografías antiguas"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Si se altera el contenido o estructura original de un documento:",
+    opciones: [
+      "A) Se mejora su preservación",
+      "B) Se facilita su digitalización",
+      "C) Ha perdido su fijeza",
+      "D) Se aumenta su valor histórico",
+      "E) Se simplifica su catalogación"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre las funciones de la archivística está:",
+    opciones: [
+      "A) Solo almacenar documentos indefinidamente",
+      "B) Únicamente digitalizar archivos",
+      "C) Generar normas que permitan la identificación y recuperación de documentos",
+      "D) Exclusivamente destruir documentación antigua",
+      "E) Solo fotografiar documentos históricos"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La archivística debe definir:",
+    opciones: [
+      "A) Solo quién puede acceder al archivo",
+      "B) Únicamente el presupuesto necesario",
+      "C) El tiempo que documentos deben permanecer archivados antes de eliminarse",
+      "D) Exclusivamente el espacio físico requerido",
+      "E) Solo el personal necesario"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El término griego 'archeîon' significa:",
+    opciones: [
+      "A) Documento antiguo",
+      "B) Residencia de los magistrados o lugar donde se guardan registros",
+      "C) Biblioteca pública",
+      "D) Escritura oficial",
+      "E) Depósito de libros"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Según el Consejo Internacional de Archivos (2020), archivo es:",
+    opciones: [
+      "A) Solo documentos históricos antiguos",
+      "B) Únicamente registros digitales",
+      "C) El conjunto de documentos producidos o recibidos por personas u organismos",
+      "D) Exclusivamente documentos legales",
+      "E) Solo información clasificada"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Según la Real Academia de la Lengua Española (2015), archivo es:",
+    opciones: [
+      "A) Solo el edificio donde se guardan documentos",
+      "B) Únicamente documentos digitales",
+      "C) El conjunto ordenado de documentos producidos en ejercicio de funciones",
+      "D) Exclusivamente registros históricos",
+      "E) Solo información confidencial"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El origen del archivo está en:",
+    opciones: [
+      "A) Una ley gubernamental",
+      "B) Una institución que produce testimonios de su gestión",
+      "C) Un decreto administrativo",
+      "D) Una orden judicial",
+      "E) Un reglamento internacional"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Respecto al valor informativo de los documentos:",
+    opciones: [
+      "A) Todos los documentos tienen el mismo valor",
+      "B) Solo los antiguos tienen valor",
+      "C) Los documentos tienen variabilidad de valor informativo",
+      "D) Únicamente los digitales tienen valor",
+      "E) Solo los firmados tienen valor"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La fase administrativa o activa del ciclo vital del documento es cuando:",
+    opciones: [
+      "A) El documento está en proceso de destrucción",
+      "B) El documento tiene su valor de uso administrativo",
+      "C) El documento ha sido archivado permanentemente",
+      "D) El documento ha perdido toda utilidad",
+      "E) El documento está en proceso legal"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "La fase inactiva del ciclo vital del documento es cuando:",
+    opciones: [
+      "A) El documento está en máximo uso",
+      "B) El documento acaba de ser creado",
+      "C) El documento ha dejado de usarse",
+      "D) El documento está en proceso de creación",
+      "E) El documento se usa ocasionalmente"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "La fase permanente del ciclo vital del documento significa que:",
+    opciones: [
+      "A) Se destruye el documento",
+      "B) Se usa constantemente el documento",
+      "C) Se destina a conservación y se archiva",
+      "D) Se digitaliza obligatoriamente",
+      "E) Se envía a otra institución"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El sistema de clasificación alfabética es:",
+    opciones: [
+      "A) El más complejo de todos",
+      "B) El más utilizado y el más sencillo",
+      "C) El menos confiable",
+      "D) Solo para archivos digitales",
+      "E) Exclusivo de instituciones grandes"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "En la clasificación alfabética, la palabra ordenatriz es:",
+    opciones: [
+      "A) Siempre el nombre propio",
+      "B) La palabra que se tomará como referencia para el orden",
+      "C) La fecha del documento",
+      "D) El número de expediente",
+      "E) El tipo de documento"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "Para ordenar nombres de personas físicas, la palabra ordenatriz es:",
+    opciones: [
+      "A) El nombre propio siempre",
+      "B) El segundo apellido",
+      "C) El primer apellido",
+      "D) La dirección",
+      "E) La profesión"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "El sistema numérico de clasificación sigue:",
+    opciones: [
+      "A) El orden alfabético de autores",
+      "B) La fecha de creación exclusivamente",
+      "C) Un número asignado mediante orden decimal (0-9)",
+      "D) La importancia del documento",
+      "E) El tamaño físico del documento"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "En el sistema numérico de clasificación es necesario:",
+    opciones: [
+      "A) Memorizar todos los códigos",
+      "B) Hacer una ficha con el número y nombre del tema",
+      "C) Usar solo números de dos dígitos",
+      "D) Cambiar los códigos mensualmente",
+      "E) Archivar solo documentos importantes"
+    ],
+    correcta: [1]
+  },
+  {
+    texto: "El sistema alfanumérico consiste en:",
+    opciones: [
+      "A) Usar solo letras del alfabeto",
+      "B) Usar exclusivamente números",
+      "C) Una mezcla entre sistema alfabético y numérico",
+      "D) Ordenar solo por fechas",
+      "E) Clasificar solo por importancia"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Para organizar un archivo central se debe conocer:",
+    opciones: [
+      "A) Solo el presupuesto disponible",
+      "B) Únicamente el personal asignado",
+      "C) La estructura organizativa de la repartición policial",
+      "D) Exclusivamente el espacio físico",
+      "E) Solo los horarios de atención"
+    ],
+    correcta: [2]
+  },
+  {
+    texto: "Entre las reglas de oro del archivo está:",
+    opciones: [
+      "A) Guardar todos los documentos indefinidamente",
+      "B) Nunca eliminar ningún documento",
+      "C) Eliminar toda documentación que no sea de utilidad",
+      "D) Archivar sin ningún orden específico",
+      "E) Mantener el archivo cerrado permanentemente"
+    ],
+    correcta: [2]
+  },
+   
+
+    ];
+
+    const form = document.getElementById("formQuiz");
+    let preguntasSeleccionadas = [];
+
+    function iniciarCuestionario(){
+      form.innerHTML = "";
+      document.querySelector(".quiz-container").innerHTML = '<form id="formQuiz"></form><button onclick="finalizar()">Finalizar</button>';
+      preguntasSeleccionadas = [...todasPreguntas]
+        .sort(() => 0.5 - Math.random())
+        .slice(0, 50);
+      const formNuevo = document.getElementById("formQuiz");
+      preguntasSeleccionadas.forEach((p, i) => {
+        let div = document.createElement("div");
+        div.className = "pregunta";
+        div.innerHTML = `<strong>${i+1}. ${p.texto}</strong><br>`;
+        p.opciones.forEach((op, j) => {
+          div.innerHTML += `<label><input type="checkbox" name="preg${i}" value="${j}"> ${op}</label><br>`;
+        });
+        formNuevo.appendChild(div);
+      });
+    }
+
+    function finalizar() {
+      let puntaje = 0;
+      let html = "<h3>Resultados:</h3>";
+      preguntasSeleccionadas.forEach((p, i) => {
+        let seleccionadas = [...document.querySelectorAll(`input[name=preg${i}]:checked`)].map(e => parseInt(e.value));
+        let correctas = p.correcta.slice().sort().toString();
+        let usuario = seleccionadas.slice().sort().toString();
+        let esCorrecto = correctas === usuario;
+        if (esCorrecto) puntaje += 2;
+        html += `<p><strong>${i+1}. ${p.texto}</strong><br>
+                 <span class="${esCorrecto?'respuesta-correcta':'respuesta-incorrecta'}">
+                 Tu respuesta: ${formatRespuesta(seleccionadas)} | Correcta: ${formatRespuesta(p.correcta)}</span></p>`;
+      });
+      let nota = puntaje;
+      html += `<h2>Nota final: ${nota}/100</h2>`;
+      html += nota >= 60 ? "<p style='color:green; font-weight:bold;'>¡Aprobado!</p>" : "<p style='color:red; font-weight:bold;'>Reprobado</p>";
+
+      document.querySelector(".quiz-container").innerHTML = html + 
+        `<div class="botones-final">
+            <button onclick="reiniciar()">Intentar otra vez</button>
+            <button onclick="volverInicio()">Volver al inicio</button>
+        </div>`;
+    }
+
+    function formatRespuesta(indices) {
+      if (indices.length === 0) return "(ninguna)";
+      return indices.map(i => String.fromCharCode(65 + i)).join(", ");
+    }
+
+    function reiniciar() {
+      iniciarCuestionario();
+    }
+
+    function volverInicio() {
+      window.location.href = "materias.html"; // 🔹 Cambia esto a tu página de inicio real
+    }
+
+    // 👉 Inicia el cuestionario al cargar la página
+    iniciarCuestionario();
+  </script>
+</body>
+</html>
